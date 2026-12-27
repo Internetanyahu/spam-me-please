@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T15:57:10+00:00",
-  "site_count": 1444,
-  "qualified_count": 152,
-  "explicit_telemarketing_count": 21,
+  "updated_at": "2026-12-27T16:32:16+00:00",
+  "site_count": 1462,
+  "qualified_count": 154,
+  "explicit_telemarketing_count": 22,
   "sites": [
     {
       "domain": "bestversionmedia.com",
@@ -2561,6 +2561,54 @@
               "label": "Phone *"
             }
           ]
+        },
+        {
+          "page_url": "https://www.brandsmartusa.com/collections/appliances-laundry-garment-care-stacked-laundry-center",
+          "action": "",
+          "method": "GET",
+          "phone_fields": [
+            {
+              "name": "phone",
+              "type": "tel",
+              "label": "Enter your phone number"
+            }
+          ]
+        },
+        {
+          "page_url": "https://www.brandsmartusa.com/collections/appliances-laundry-garment-care-stacked-laundry-center",
+          "action": "",
+          "method": "GET",
+          "phone_fields": [
+            {
+              "name": "phone",
+              "type": "tel",
+              "label": "Phone *"
+            }
+          ]
+        },
+        {
+          "page_url": "https://www.brandsmartusa.com/collections/furniture-tv-stands-entertainment-centers",
+          "action": "",
+          "method": "GET",
+          "phone_fields": [
+            {
+              "name": "phone",
+              "type": "tel",
+              "label": "Enter your phone number"
+            }
+          ]
+        },
+        {
+          "page_url": "https://www.brandsmartusa.com/collections/furniture-tv-stands-entertainment-centers",
+          "action": "",
+          "method": "GET",
+          "phone_fields": [
+            {
+              "name": "phone",
+              "type": "tel",
+              "label": "Phone *"
+            }
+          ]
         }
       ],
       "privacy_url": "https://www.brandsmartusa.com/pages/privacy-policy",
@@ -2584,7 +2632,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-16T19:48:50+00:00",
-      "last_seen": "2026-12-18T16:00:05+00:00",
+      "last_seen": "2026-12-27T16:31:35+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -3238,7 +3286,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:48:14+00:00",
-      "last_seen": "2026-12-25T16:48:45+00:00",
+      "last_seen": "2026-12-27T16:29:06+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -3894,7 +3942,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:51:09+00:00",
-      "last_seen": "2026-12-26T15:54:51+00:00",
+      "last_seen": "2026-12-27T16:30:12+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -4554,7 +4602,7 @@
       "domain": "ddsdiscounts.com",
       "url": "https://www.ddsdiscounts.com/",
       "title": "Home - dd's DISCOUNTS®",
-      "search_snippet": "dd’s DISCOUNTS has top-to-bottom savings on clothing, bed & bath, kitchen & dining, and home improvement. Find deals on … Read more",
+      "search_snippet": "dd’s DISCOUNTS has top-to-bottom savings on clothing, bed & bath, kitchen & dining, and home improvement. Find deals on …",
       "categories": [
         "rewards",
         "subscriptions"
@@ -4566,6 +4614,18 @@
       ],
       "phone_form_detected": true,
       "phone_forms": [
+        {
+          "page_url": "https://www.ddsdiscounts.com/contact-us/",
+          "action": "",
+          "method": "GET",
+          "phone_fields": [
+            {
+              "name": "phone",
+              "type": "text",
+              "label": "Phone Number"
+            }
+          ]
+        },
         {
           "page_url": "https://www.ddsdiscounts.com/contact-us/",
           "action": "",
@@ -4710,7 +4770,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T03:10:01+00:00",
-      "last_seen": "2026-12-17T15:57:11+00:00",
+      "last_seen": "2026-12-27T16:26:14+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -5442,7 +5502,7 @@
       "domain": "einsurance.com",
       "url": "https://www.einsurance.com/",
       "title": "EINSURANCE: Compare Insurance Quotes for Free - Since 1992",
-      "search_snippet": "Nov 25, 2026 · Compare auto, home, health, life, and business insurance quotes from top carriers in one place. EINSURANCE has … Read more",
+      "search_snippet": "Dec 17, 2026 · Compare Insurance Quotes From Top Insurance Providers. Compare, Quote & Save Today! Research different …",
       "categories": [
         "lead_generation"
       ],
@@ -5628,6 +5688,18 @@
               "label": "Phone (Required)"
             }
           ]
+        },
+        {
+          "page_url": "https://www.einsurance.com/contact/",
+          "action": "/contact/",
+          "method": "POST",
+          "phone_fields": [
+            {
+              "name": "input_4",
+              "type": "tel",
+              "label": "Phone (Required)"
+            }
+          ]
         }
       ],
       "privacy_url": "https://www.einsurance.com/info/privacy-policy/",
@@ -5645,7 +5717,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:47:03+00:00",
-      "last_seen": "2026-12-15T06:55:41+00:00",
+      "last_seen": "2026-12-27T16:27:50+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -6141,7 +6213,7 @@
         "sweepstakes entry form phone number sponsors marketing partners privacy policy"
       ],
       "first_seen": "2026-11-11T20:09:40+00:00",
-      "last_seen": "2026-12-26T15:47:16+00:00",
+      "last_seen": "2026-12-27T16:23:22+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -7116,7 +7188,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:44:25+00:00",
-      "last_seen": "2026-12-26T15:49:05+00:00",
+      "last_seen": "2026-12-27T16:24:42+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -8290,6 +8362,18 @@
               "label": "Phone"
             }
           ]
+        },
+        {
+          "page_url": "https://company.instacart.com/enterprise-platform/retailer-inquiries",
+          "action": "",
+          "method": "GET",
+          "phone_fields": [
+            {
+              "name": "phone",
+              "type": "tel",
+              "label": "Phone"
+            }
+          ]
         }
       ],
       "privacy_url": "https://www.instacart.com/privacy",
@@ -8316,7 +8400,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-13T17:18:18+00:00",
-      "last_seen": "2026-12-26T15:48:38+00:00",
+      "last_seen": "2026-12-27T16:24:24+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -8324,7 +8408,7 @@
       "domain": "instantpot.com",
       "url": "https://instantpot.com/collections/all",
       "title": "Products\n\n        – Instant Pot",
-      "search_snippet": "Instant Pot makes pressure cookers, air fryers, ice cream makers, toaster ovens and more. Explore kitchen appliances, recipes, how … Read more",
+      "search_snippet": "Instant Pot makes pressure cookers, air fryers, ice cream makers, toaster ovens and more. Explore kitchen appliances, recipes, how …",
       "categories": [
         "subscriptions",
         "sweepstakes"
@@ -8337,6 +8421,18 @@
       ],
       "phone_form_detected": true,
       "phone_forms": [
+        {
+          "page_url": "https://instantpot.com/pages/register",
+          "action": "https://webto.salesforce.com/servlet/servlet.WebToCase?encoding=UTF-8",
+          "method": "POST",
+          "phone_fields": [
+            {
+              "name": "phone",
+              "type": "text",
+              "label": "Phone (Optional) 555-123-4567"
+            }
+          ]
+        },
         {
           "page_url": "https://instantpot.com/pages/register",
           "action": "https://webto.salesforce.com/servlet/servlet.WebToCase?encoding=UTF-8",
@@ -8541,7 +8637,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-13T17:18:20+00:00",
-      "last_seen": "2026-12-17T15:55:33+00:00",
+      "last_seen": "2026-12-27T16:24:26+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -8651,6 +8747,101 @@
       "http_status": 200,
       "first_seen": "2026-11-13T17:22:08+00:00",
       "last_seen": "2026-11-13T17:22:08+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "domain": "jkmoving.com",
+      "url": "https://www.jkmoving.com/",
+      "title": "Relocation, Storage and Moving Services | JK Moving Services",
+      "search_snippet": "We plan your relocation with that goal, coordinating with your IT, facilities, and building management so equipment arrives safely and …",
+      "categories": [],
+      "signup_pages_checked": [
+        "https://www.jkmoving.com/",
+        "https://www.jkmoving.com/contact-us",
+        "https://www.jkmoving.com/media-center"
+      ],
+      "phone_form_detected": true,
+      "phone_forms": [
+        {
+          "page_url": "https://www.jkmoving.com/",
+          "action": "/",
+          "method": "POST",
+          "phone_fields": [
+            {
+              "name": "input_5",
+              "type": "tel",
+              "label": "Phone Number *"
+            }
+          ]
+        },
+        {
+          "page_url": "https://www.jkmoving.com/",
+          "action": "/",
+          "method": "POST",
+          "phone_fields": [
+            {
+              "name": "input_5",
+              "type": "tel",
+              "label": "Phone Number *"
+            }
+          ]
+        },
+        {
+          "page_url": "https://www.jkmoving.com/",
+          "action": "/",
+          "method": "POST",
+          "phone_fields": [
+            {
+              "name": "input_5",
+              "type": "tel",
+              "label": "Phone Number *"
+            }
+          ]
+        },
+        {
+          "page_url": "https://www.jkmoving.com/media-center",
+          "action": "/media-center",
+          "method": "POST",
+          "phone_fields": [
+            {
+              "name": "input_5",
+              "type": "tel",
+              "label": "Phone Number *"
+            }
+          ]
+        },
+        {
+          "page_url": "https://www.jkmoving.com/contact-us",
+          "action": "/contact-us",
+          "method": "POST",
+          "phone_fields": [
+            {
+              "name": "input_5",
+              "type": "tel",
+              "label": "Phone Number *"
+            }
+          ]
+        }
+      ],
+      "privacy_url": "https://www.jkmoving.com/privacy-policy",
+      "privacy_policy_checked": true,
+      "marketing_disclosure_patterns": [
+        "(personal information|personal data|information|data).{0,100}sell",
+        "sell.{0,100}(personal information|personal data|information|data)"
+      ],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [
+        "t to notify you electronically. however, jkms is not responsible for any unintentional disclosure or loss of your information. sharing information with third parties jkms does not sell, rent or lease its customer lists to third parties. jkms may share data with trusted partners to help perform statistical analysis, send you email or postal mail, provide customer support, or arrange for services. all such third parties are prohibited from using your personal information fo",
+        "ase transaction. in the event of a security breach, we will attempt to notify you electronically. however, jkms is not responsible for any unintentional disclosure or loss of your information. sharing information with third parties jkms does not sell, rent or lease its customer lists to third parties. jkms may share data with trusted partners to help perform statistical analysis, send you email or postal mail, provide customer support, or arrange for services. all s"
+      ],
+      "qualified_phone_and_marketing_disclosure": true,
+      "search_queries": [
+        "moving quote form phone number shared providers"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:28:48+00:00",
+      "last_seen": "2026-12-27T16:28:48+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -8795,6 +8986,58 @@
       "http_status": 200,
       "first_seen": "2026-11-11T22:47:57+00:00",
       "last_seen": "2026-11-11T22:47:57+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "domain": "laautoshow.com",
+      "url": "https://laautoshow.com/",
+      "title": "LA Auto Show – The Most Influential Auto Show",
+      "search_snippet": "One of the world's largest auto and mobility shows with 1,000 vehicles returns Nov 20-29, 2026. Enjoy comparison car shopping, test …",
+      "categories": [
+        "subscriptions"
+      ],
+      "signup_pages_checked": [
+        "https://laautoshow.com/",
+        "https://laautoshow.com/contact/"
+      ],
+      "phone_form_detected": true,
+      "phone_forms": [
+        {
+          "page_url": "https://laautoshow.com/contact/",
+          "action": "",
+          "method": "POST",
+          "phone_fields": [
+            {
+              "name": "form_fields[field_8a816b1]",
+              "type": "tel",
+              "label": "Telephone:"
+            }
+          ]
+        }
+      ],
+      "privacy_url": "https://laautoshow.com/privacy-policy/",
+      "privacy_policy_checked": true,
+      "marketing_disclosure_patterns": [
+        "(marketing partners|advertising partners|third.party marketers|lead generators).{0,120}(share|receive|provide|disclose)",
+        "marketing purposes",
+        "sell.{0,100}(personal information|personal data|information|data)",
+        "share.{0,120}(marketing partners|advertising partners|third.party marketers|lead generators|advertisers)"
+      ],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [
+        " the age of 13, a parent or legal guardian must affirmatively authorize any such disclosure. we do not require a user or consumer to create an account in order to direct us not to sell the user’s/consumer’s personal information. user/consumers can also opt-out by sending an email to our webmaster at [email protected] , sending a written, postpaid request addressed to: ansa productions, inc., 1031 s. broadway, suite 500, los angeles, california",
+        "ed on our good faith belief that it is necessary to conform or comply with such law, request or court order or to protect the users of our websites or the public. la auto show may share any information with third-party service providers, advertisers, exhibitors or others. if you make a purchase through this site you will be directed to a third-party vendor site and that vendor will ask you for personally identifiable information. you should carefully review the pri",
+        "efinition of the term “sell” which includes disclosing personal information to any third party for valuable consideration. we do not share any personal information with any of our advertising partners, nor do we disclose any cookie data to any third parties. in addition, we are required to provide user certain information about the business and commercial purposes for which we collect and share user personal information. we may use or disclose user personal information we collect for the business purposes describ",
+        "n. you should carefully review the privacy policy of the third-party vendor to understand how they will collect and use your personal information. survey data is used for internal marketing purposes and to better understand our prospect audience. collected data may be sold or shared with a third party at any time. collected data is stored in several 3rd party databases including but not limited to shortstack, surve"
+      ],
+      "qualified_phone_and_marketing_disclosure": true,
+      "search_queries": [
+        "auto insurance quote phone number marketing partners privacy policy"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:27:51+00:00",
+      "last_seen": "2026-12-27T16:27:51+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -10107,7 +10350,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:47:53+00:00",
-      "last_seen": "2026-12-26T15:53:03+00:00",
+      "last_seen": "2026-12-27T16:28:41+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -11773,7 +12016,7 @@
       "domain": "progressive.com",
       "url": "https://www.progressive.com/",
       "title": "An Insurance Company You Can Rely On | Progressive",
-      "search_snippet": "Get an insurance quote in minutes from a top-rated company. Find 24/7 support and insurance for you, your family, and your … Read more",
+      "search_snippet": "From general liability to cyber insurance, you can find the coverages you need to protect your company from severe financial loss.",
       "categories": [
         "ad_supported_media",
         "rewards"
@@ -12041,7 +12284,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:46:46+00:00",
-      "last_seen": "2026-12-25T16:47:16+00:00",
+      "last_seen": "2026-12-27T16:27:40+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -13526,7 +13769,7 @@
         "sweepstakes entry form phone number sponsors marketing partners privacy policy"
       ],
       "first_seen": "2026-11-11T20:09:41+00:00",
-      "last_seen": "2026-12-26T15:47:17+00:00",
+      "last_seen": "2026-12-27T16:23:18+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -14212,9 +14455,9 @@
     },
     {
       "domain": "uhaul.com",
-      "url": "https://www.uhaul.com/MovingHelp/Eagan-MN-55122/1/Results/",
-      "title": "Local Moving Labor in Eagan, MN | U-Haul",
-      "search_snippet": "Oct 27, 2026 · Find local Moving Help in Eagan, MN with Moving Help®. Book loading and unloading services from the best local …",
+      "url": "https://www.uhaul.com/",
+      "title": "Your moving and storage resource | U-Haul",
+      "search_snippet": "Looking for trucks, trailers, storage, U-Box® containers or moving supplies? With over 25,000 locations, U-Haul is your one-stop …",
       "categories": [
         "ad_supported_media",
         "rewards"
@@ -14498,7 +14741,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:47:59+00:00",
-      "last_seen": "2026-12-26T15:53:08+00:00",
+      "last_seen": "2026-12-27T16:28:44+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -15398,7 +15641,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:43:39+00:00",
-      "last_seen": "2026-12-26T15:47:48+00:00",
+      "last_seen": "2026-12-27T16:23:46+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -15522,7 +15765,7 @@
       "domain": "insurance.com",
       "url": "https://www.insurance.com/",
       "title": "Insurance Quotes and Comparison - Car, Life, Home & Health",
-      "search_snippet": "Oct 6, 2009 · Easily compare insurance rates from top companies. Save time & money when searching for the best auto, life, home, … Read more",
+      "search_snippet": "Oct 6, 2009 · Whether you’re shopping for your first car insurance policy or coverage for your vacation home, you need trusted …",
       "categories": [
         "lead_generation",
         "rewards"
@@ -15557,7 +15800,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-19T18:28:32+00:00",
-      "last_seen": "2026-12-25T16:46:59+00:00",
+      "last_seen": "2026-12-27T16:27:44+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -15607,7 +15850,7 @@
       "domain": "rd.com",
       "url": "https://www.rd.com/list/uplifting-quotes/",
       "title": "Inspirational Quotes for 2024: 100 Uplifting Inspirational Quotes",
-      "search_snippet": "Oct 2, 2024 · When it feels like the world is against you, let these inspirational quotes lift your spirits and motivate you to keep going.",
+      "search_snippet": "Oct 2, 2024 · To uplift your daily life, we combed through the Reader’s Digest archives to collect 100 of the most motivational quotes …",
       "categories": [
         "subscriptions"
       ],
@@ -15645,7 +15888,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-12-15T06:55:21+00:00",
-      "last_seen": "2026-12-15T06:55:21+00:00",
+      "last_seen": "2026-12-27T16:27:03+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -15750,7 +15993,7 @@
         "survey participant registration telephone number lead generation"
       ],
       "first_seen": "2026-11-11T20:10:09+00:00",
-      "last_seen": "2026-12-26T15:49:20+00:00",
+      "last_seen": "2026-12-27T16:24:56+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -15800,6 +16043,46 @@
       "http_status": 200,
       "first_seen": "2026-12-07T23:07:54+00:00",
       "last_seen": "2026-12-26T15:52:44+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "domain": "w-insurance.com",
+      "url": "https://w-insurance.com/",
+      "title": "Insurance Coverage for Auto, Home, Condo & Renters | W Insurance",
+      "search_snippet": "Browse the insurance products we offer and find out how W Insurance can help you find the coverage you need. Save on auto …",
+      "categories": [
+        "ad_supported_media"
+      ],
+      "signup_pages_checked": [
+        "https://w-insurance.com/",
+        "https://w-insurance.com/renters-insurance/",
+        "https://w-insurance.com/support/contact-us"
+      ],
+      "phone_form_detected": false,
+      "phone_forms": [],
+      "privacy_url": "https://w-insurance.com/legal/privacy-policy?intcmp=footer_legalsecurity_privacypolicy",
+      "privacy_policy_checked": true,
+      "marketing_disclosure_patterns": [
+        "(personal information|personal data|information|data).{0,100}sell",
+        "sell.{0,100}(personal information|personal data|information|data)",
+        "telemarketing"
+      ],
+      "explicit_telemarketing_terms": [
+        "telemarketing"
+      ],
+      "privacy_evidence_excerpts": [
+        "our personal information right to delete your personal information right to correct right to limit the use and disclosure of sensitive personal information right to opt-out of the selling or sharing of personal information right to non-discrimination marketing communications and opt-out rights how we verify your identity and requests responding to your requests submitting a request through your authorized agent how to submit a request per",
+        "lifornia privacy rights right to know about your personal information right to delete your personal information right to correct right to limit the use and disclosure of sensitive personal information right to opt-out of the selling or sharing of personal information right to non-discrimination marketing communications and opt-out rights how we verify your identity and requests responding to your requests submitting a request through your author",
+        " you opt out of marketing emails and telephone calls, we may still send emails or call you for transactional purposes or to fulfill our obligations under your insurance policy. b. telemarketing communications we will respond to your request within forty-five (45) days. however, in certain circumstances, we may require additional time to process your request, as permitted by the ccpa. we will advise you within "
+      ],
+      "qualified_phone_and_marketing_disclosure": false,
+      "search_queries": [
+        "insurance quote form phone number shared with agents partners"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:27:43+00:00",
+      "last_seen": "2026-12-27T16:27:43+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -15898,6 +16181,47 @@
       "http_status": 200,
       "first_seen": "2026-12-16T04:33:29+00:00",
       "last_seen": "2026-12-16T04:33:29+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "domain": "1stdibs.com",
+      "url": "https://www.1stdibs.com/buy/collectable-vintage-radios/",
+      "title": "Collectable Vintage Radios - 52 For Sale on 1stDibs | collectable radios, vintage radios for sale, collectible radios",
+      "search_snippet": "Shop our collectable vintage radios selection from top sellers and makers around the world. Global shipping available.",
+      "categories": [
+        "ad_supported_media",
+        "rewards"
+      ],
+      "signup_pages_checked": [
+        "https://www.1stdibs.com/buy/collectable-vintage-radios/",
+        "https://www.1stdibs.com/collections/entertaining/",
+        "https://www.1stdibs.com/trade/apply/"
+      ],
+      "phone_form_detected": false,
+      "phone_forms": [],
+      "privacy_url": "https://www.1stdibs.com/about/privacy-policy/",
+      "privacy_policy_checked": true,
+      "marketing_disclosure_patterns": [
+        "(personal information|personal data|information|data).{0,100}sell",
+        "lead generation",
+        "marketing purposes",
+        "sell.{0,100}(personal information|personal data|information|data)"
+      ],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [
+        " design professional as part of our trade 1st program, we also collect information related to the business, including business contact information, identifiers, and documentation. seller account . when you open a seller account with 1stdibs, in addition to contact information (such as your name, email address, and phone number), you will also be required to provide information about your company and any reseller or trade association information (including items to be sold, selling experience",
+        "l and business affiliation where relevant, and contact information). where a buyer account is registered to a design professional as part of our trade 1st program, we also collect information related to the business, including business contact information, identifiers, and documentation. seller account . when you open a seller account with 1stdibs, in addition to contact information (such as your name, email address, and phone number), you will also be required to provide information about your company and a",
+        "ctivities when offering or purchasing products for sale or otherwise engaging with the services. others. we also collect information from third party sources, such as conferences, lead generation providers and others who supply business contact information, analytics, and data, other individuals (including individuals at your organization), and publicly available sources, including publicly visible social media ",
+        "vices in such a way that the information cannot reasonably be linked to you or your device. we may use de-identified or aggregated data for any purpose, including for research and marketing purposes, and we may disclose such data to any third parties, including advertisers, promotional partners, sponsors, and others. legal basis for processing information. some jurisdictions require us to have a legal basis for pro"
+      ],
+      "qualified_phone_and_marketing_disclosure": false,
+      "search_queries": [
+        "event ticket giveaway phone number sponsors marketing"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:30:17+00:00",
+      "last_seen": "2026-12-27T16:30:17+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -16492,7 +16816,7 @@
       "domain": "aarp.org",
       "url": "https://www.aarp.org/entertainment/sweeps/",
       "title": "Sweepstakes and Contests from AARP",
-      "search_snippet": "Enter the latest sweepstakes from AARP for your chance to win cash prizes, contest entries and more. Or join AARP Rewards for … Read more",
+      "search_snippet": "Enter the latest sweepstakes from AARP for your chance to win cash prizes, contest entries and more. Or join AARP Rewards for …",
       "categories": [
         "rewards",
         "subscriptions",
@@ -16524,7 +16848,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-12-20T15:22:18+00:00",
-      "last_seen": "2026-12-21T19:15:26+00:00",
+      "last_seen": "2026-12-27T16:23:28+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -16688,7 +17012,7 @@
       "domain": "abc7news.com",
       "url": "https://abc7news.com/",
       "title": "ABC7 Bay Area and San Francisco | KGO Eyewitness News",
-      "search_snippet": "Olivia Kim Quinn's family is demanding justice as SFPD defends its investigation into her fatal shooting by an off-duty federal officer. …",
+      "search_snippet": "Watch ABC News live news stream and get 24/7 latest, breaking news coverage, and live video. We celebrate the good in America's …",
       "categories": [
         "ad_supported_media",
         "subscriptions"
@@ -16696,6 +17020,7 @@
       "signup_pages_checked": [
         "https://abc7news.com/",
         "https://abc7news.com/post/contact-7-side/47207/?userab=abcn_article_nfy_v2-691*control-3727%2Cotv_web_content_rec-539*variant_c_trending-2268%2Cotv_web_topic-580*variant_b_topic_redesign-2509%2Cfollow_abcnews_otv_on_google-654*variant_c_share_plus_google_button-3496%2Cotv_search_page_design_unification-546*variant_b_search_redesign-2300%2Cfollow_otv_on_google-683*variant_a_control-3659%2Cotv_web_live-581*variant_b_live_redesign-2511%2Cabcn_news_for_you_exp-757*variant_b_one_article-4048%2Cotv_web_content_rec_v2-703*control-3787%2Cabcn_sfv_ad_ratios-595*variant_a-2566%2Cotvlink_abcnnav-576*variant_c_localnews-3316%2Cabcn_verts_article_entry-747*variant_b_mid_entry-3999%2Cabcn_verts_temporal_ctx-749*variant_b_temporal-4005%2Cabcn_verts_carousel_pos-746*variant_c_highest-4045%2Cabcn_verts_duration_badge-748*variant_b_no_badge-4002",
+        "https://abc7news.com/post/contact-7-side/47207/?userab=abcn_article_nfy_v2-691*control-3727%2Cotv_web_content_rec-539*variant_c_trending-2268%2Cotv_web_topic-580*variant_b_topic_redesign-2509%2Cfollow_abcnews_otv_on_google-654*variant_c_share_plus_google_button-3496%2Cotv_search_page_design_unification-546*variant_b_search_redesign-2300%2Cfollow_otv_on_google-683*variant_c_share_plus_google_button-3662%2Cotv_web_live-581*variant_b_live_redesign-2511%2Cabcn_news_for_you_exp-757*variant_a_control-4046%2Cotv_web_content_rec_v2-703*control-3787%2Cotvlink_abcnnav-576*variant_c_localnews-3316%2Cabcn_verts_article_entry-747*variant_a_control-3997%2Cabcn_verts_temporal_ctx-749*variant_b_temporal-4005%2Cabcn_verts_carousel_pos-746*variant_c_highest-4045%2Cabcn_verts_duration_badge-748*variant_b_no_badge-4002",
         "https://abc7news.com/post/contact-san-francisco-bay-area-news-tips-abc7-eyewitness/5314558/"
       ],
       "phone_form_detected": false,
@@ -16715,7 +17040,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-12-19T15:11:24+00:00",
-      "last_seen": "2026-12-19T15:11:24+00:00",
+      "last_seen": "2026-12-27T16:30:56+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -17075,7 +17400,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:51:18+00:00",
-      "last_seen": "2026-12-26T15:55:04+00:00",
+      "last_seen": "2026-12-27T16:30:37+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -17307,7 +17632,7 @@
       "domain": "adobe.com",
       "url": "https://www.adobe.com/express/templates/newsletter",
       "title": "Free Newsletter Templates | Adobe Express",
-      "search_snippet": "Choose from dozens of online newsletter template ideas from Adobe Express to help you easily create your own free newsletter. All … Read more",
+      "search_snippet": "Choose from dozens of online newsletter template ideas from Adobe Express to help you easily create your own free newsletter. All …",
       "categories": [
         "ad_supported_media",
         "subscriptions"
@@ -17322,7 +17647,7 @@
         "reader rewards program publisher"
       ],
       "first_seen": "2026-11-11T20:11:01+00:00",
-      "last_seen": "2026-12-25T16:45:34+00:00",
+      "last_seen": "2026-12-27T16:26:20+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -18332,7 +18657,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T03:14:00+00:00",
-      "last_seen": "2026-12-26T15:56:54+00:00",
+      "last_seen": "2026-12-27T16:32:04+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -19084,7 +19409,7 @@
       "domain": "apps.microsoft.com",
       "url": "https://apps.microsoft.com/detail/9mw3cmw8jksd?hl=en-US&gl=US",
       "title": "Microsoft Rewards - Free download and install on Windows | Microsoft Store",
-      "search_snippet": "Enjoy rewards sooner with Rewards app for Windows. It’s a quicker way to get to daily offers. Plus, more features are on the way. …",
+      "search_snippet": "The Microsoft Rewards app for Windows puts your rewards experience right on your desktop, where you can: Download the app, …",
       "categories": [
         "rewards"
       ],
@@ -19099,7 +19424,7 @@
         "rewards program sign up points official"
       ],
       "first_seen": "2026-11-11T20:10:07+00:00",
-      "last_seen": "2026-12-26T15:49:49+00:00",
+      "last_seen": "2026-12-27T16:25:31+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -19343,7 +19668,7 @@
       "domain": "arkadium.com",
       "url": "https://www.arkadium.com/free-online-games/",
       "title": "Play Free Games Online - No Download Fun Games to Play!",
-      "search_snippet": "Dive into endless entertainment with our free online games. Enjoy games like Sudoku, Crosswords, Solitare, and more. Click to play …",
+      "search_snippet": "At Arkadium, you’ll find a wide variety of free online games, from classic Solitaire and Mahjong to crosswords, word games, and …",
       "categories": [
         "subscriptions",
         "sweepstakes"
@@ -19374,7 +19699,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:44:00+00:00",
-      "last_seen": "2026-12-26T15:48:08+00:00",
+      "last_seen": "2026-12-27T16:23:55+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -19435,6 +19760,73 @@
       "http_status": 200,
       "first_seen": "2026-12-14T01:11:11+00:00",
       "last_seen": "2026-12-14T01:11:11+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "domain": "aspireplans.com",
+      "url": "https://www.aspireplans.com/",
+      "title": "Financial Advisors | Aspire Financial Planning | Roseville, CA",
+      "search_snippet": "Our team of financial advisors will design a plan to evaluate your current financial situation and direct you toward true financial …",
+      "categories": [
+        "surveys"
+      ],
+      "signup_pages_checked": [
+        "https://www.aspireplans.com/",
+        "https://www.aspireplans.com/#contact",
+        "https://www.aspireplans.com/#survey-section"
+      ],
+      "phone_form_detected": true,
+      "phone_forms": [
+        {
+          "page_url": "https://www.aspireplans.com/",
+          "action": "",
+          "method": "POST",
+          "phone_fields": [
+            {
+              "name": "input_3",
+              "type": "text",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "page_url": "https://www.aspireplans.com/#survey-section",
+          "action": "",
+          "method": "POST",
+          "phone_fields": [
+            {
+              "name": "input_3",
+              "type": "text",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "page_url": "https://www.aspireplans.com/#contact",
+          "action": "",
+          "method": "POST",
+          "phone_fields": [
+            {
+              "name": "input_3",
+              "type": "text",
+              "label": ""
+            }
+          ]
+        }
+      ],
+      "privacy_url": "https://carson-marketing.s3-us-west-2.amazonaws.com/Carson+Privacy+Policy.pdf",
+      "privacy_policy_checked": false,
+      "marketing_disclosure_patterns": [],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [],
+      "qualified_phone_and_marketing_disclosure": false,
+      "search_queries": [
+        "financial services lead form phone number third party marketing"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:29:34+00:00",
+      "last_seen": "2026-12-27T16:29:34+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -20479,7 +20871,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:47:38+00:00",
-      "last_seen": "2026-12-26T15:52:47+00:00",
+      "last_seen": "2026-12-27T16:28:03+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -20515,9 +20907,9 @@
     },
     {
       "domain": "bankrate.com",
-      "url": "https://www.bankrate.com/mortgages/mortgage-rates/",
-      "title": "Current Mortgage Rates: Compare Today's Rates | Bankrate",
-      "search_snippet": "3 days ago · Compare rates today to get your best available rate and avoid overpaying. Showing results for: Single-family home, 30 … Read more",
+      "url": "https://www.bankrate.com/mortgages/mortgage-calculator/",
+      "title": "Mortgage Calculator | Bankrate",
+      "search_snippet": "Use our free mortgage calculator to estimate your monthly mortgage payments. Account for interest rates and break down payments …",
       "categories": [
         "rewards"
       ],
@@ -20544,7 +20936,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:47:31+00:00",
-      "last_seen": "2026-12-25T16:47:32+00:00",
+      "last_seen": "2026-12-27T16:28:10+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -20607,7 +20999,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T03:12:19+00:00",
-      "last_seen": "2026-12-24T16:44:08+00:00",
+      "last_seen": "2026-12-27T16:29:39+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -20983,9 +21375,9 @@
     },
     {
       "domain": "blog.hubspot.com",
-      "url": "https://blog.hubspot.com/marketing/what-is-marketing",
-      "title": "What is Marketing, and What's Its Purpose?",
-      "search_snippet": "Apr 30, 2025 · How is marketing defined? Learn about the various types of marketing today, its connection to advertising, and the …",
+      "url": "https://blog.hubspot.com/marketing/how-to-create-email-newsletters-ht",
+      "title": "How to create an email newsletter [expert tips & checklist]",
+      "search_snippet": "Nov 24, 2026 · A newsletter is one type of email marketing campaign. What distinguishes it is that it arrives regularly and includes …",
       "categories": [
         "ad_supported_media",
         "rewards",
@@ -21000,7 +21392,7 @@
       ],
       "phone_form_detected": false,
       "phone_forms": [],
-      "privacy_url": "https://legal.hubspot.com/privacy-policy",
+      "privacy_url": "https://www.hubspot.com/state-of-marketing",
       "privacy_policy_checked": true,
       "marketing_disclosure_patterns": [
         "(marketing partners|advertising partners|third.party marketers|lead generators).{0,120}(share|receive|provide|disclose)"
@@ -21017,7 +21409,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T03:14:07+00:00",
-      "last_seen": "2026-12-26T15:56:56+00:00",
+      "last_seen": "2026-12-27T16:26:24+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -21447,7 +21839,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:51:52+00:00",
-      "last_seen": "2026-12-26T15:55:51+00:00",
+      "last_seen": "2026-12-27T16:31:38+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -21509,7 +21901,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-14T15:59:34+00:00",
-      "last_seen": "2026-12-26T15:55:47+00:00",
+      "last_seen": "2026-12-27T16:31:29+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -22024,7 +22416,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:51:53+00:00",
-      "last_seen": "2026-12-26T15:56:10+00:00",
+      "last_seen": "2026-12-27T16:31:41+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -22333,7 +22725,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T03:12:00+00:00",
-      "last_seen": "2026-12-26T15:53:49+00:00",
+      "last_seen": "2026-12-27T16:29:11+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -22383,7 +22775,7 @@
       "domain": "caranddriver.com",
       "url": "https://www.caranddriver.com/",
       "title": "Car and Driver: New Car Reviews, Buying Advice and News",
-      "search_snippet": "Dec 18, 2026 · Covering the automotive industry since 1955 with in-depth reviews and analysis, features, auto show reporting, and …",
+      "search_snippet": "6 days ago · Covering the automotive industry since 1955 with in-depth reviews and analysis, features, auto show reporting, and …",
       "categories": [
         "ad_supported_media",
         "rewards",
@@ -22408,7 +22800,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:43:43+00:00",
-      "last_seen": "2026-12-26T15:47:49+00:00",
+      "last_seen": "2026-12-27T16:23:48+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -22478,6 +22870,33 @@
       "http_status": 200,
       "first_seen": "2026-12-07T23:08:54+00:00",
       "last_seen": "2026-12-07T23:08:54+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "domain": "careerbridge.wa.gov",
+      "url": "https://careerbridge.wa.gov/",
+      "title": "Career Bridge Home Page - Career Bridge",
+      "search_snippet": "List your training programs on Career Bridge We work with private career schools, colleges, universities, apprenticeships, and other …",
+      "categories": [],
+      "signup_pages_checked": [
+        "https://careerbridge.wa.gov/",
+        "https://careerbridge.wa.gov/get-help/contact-us"
+      ],
+      "phone_form_detected": false,
+      "phone_forms": [],
+      "privacy_url": "https://careerbridge.wa.gov/about-us/privacy-policy",
+      "privacy_policy_checked": true,
+      "marketing_disclosure_patterns": [],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [],
+      "qualified_phone_and_marketing_disclosure": false,
+      "search_queries": [
+        "career training inquiry phone number third party marketing"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:29:09+00:00",
+      "last_seen": "2026-12-27T16:29:09+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -22599,7 +23018,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:48:16+00:00",
-      "last_seen": "2026-12-26T15:53:29+00:00",
+      "last_seen": "2026-12-27T16:29:02+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -22698,7 +23117,7 @@
       "domain": "careers.microsoft.com",
       "url": "https://careers.microsoft.com/v2/global/en/home.html",
       "title": "Home | Microsoft Careers",
-      "search_snippet": "Explore resources to help you prepare—Microsoft is here to support your interview journey.",
+      "search_snippet": "Explore Microsoft’s world-class benefits designed to help you and your family live well. We will only achieve our mission if we live our …",
       "categories": [],
       "signup_pages_checked": [
         "https://careers.microsoft.com/v2/global/en/home.html"
@@ -22716,7 +23135,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-23T21:38:38+00:00",
-      "last_seen": "2026-12-15T06:57:37+00:00",
+      "last_seen": "2026-12-27T16:29:02+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -22844,7 +23263,7 @@
       "domain": "careers.wa.gov",
       "url": "https://careers.wa.gov/",
       "title": "careers.wa.gov  -  Find a job working for Washington state",
-      "search_snippet": "Working for Washington government is a great career choice. Washington is a great place to work, play and raise a family. Receive … Read more",
+      "search_snippet": "Working for Washington government is a great career choice. Washington is a great place to work, play and raise a family. Receive …",
       "categories": [],
       "signup_pages_checked": [
         "https://careers.wa.gov/"
@@ -22868,7 +23287,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-25T19:33:07+00:00",
-      "last_seen": "2026-12-11T02:51:26+00:00",
+      "last_seen": "2026-12-27T16:29:00+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -22967,7 +23386,7 @@
       "domain": "carmax.com",
       "url": "https://www.carmax.com/",
       "title": "CarMax - Shop for used cars, then buy online or at a store",
-      "search_snippet": "Search used cars, research vehicle models, and compare cars, all online at carmax.com.",
+      "search_snippet": "Price assumes that final purchase will be made in the State of VA, unless vehicle is non-transferable. Vehicle subject to prior sale. …",
       "categories": [],
       "signup_pages_checked": [
         "https://www.carmax.com/",
@@ -22990,7 +23409,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:43:38+00:00",
-      "last_seen": "2026-12-26T15:47:51+00:00",
+      "last_seen": "2026-12-27T16:23:47+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -23176,7 +23595,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:43:28+00:00",
-      "last_seen": "2026-12-26T15:47:37+00:00",
+      "last_seen": "2026-12-27T16:23:36+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -23184,7 +23603,7 @@
       "domain": "cash.ch",
       "url": "https://www.cash.ch/",
       "title": "Alles über Finanzen: News, Banking & Trading | cash",
-      "search_snippet": "16 hours ago · Eine Aktie kaufen: Wie geht das? Wer zum ersten Mal eine Aktie kaufen will, fühlt sich schnell überfordert. Doch …",
+      "search_snippet": "Eine Aktie kaufen: Wie geht das? Wer zum ersten Mal eine Aktie kaufen will, fühlt sich schnell überfordert. Doch Online-Trading …",
       "categories": [
         "subscriptions"
       ],
@@ -23205,7 +23624,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:43:36+00:00",
-      "last_seen": "2026-12-24T16:39:07+00:00",
+      "last_seen": "2026-12-27T16:23:42+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -23443,13 +23862,14 @@
     },
     {
       "domain": "cbsnews.com",
-      "url": "https://www.cbsnews.com/news/what-is-a-timeshare-cbs-news-explains/",
-      "title": "Timeshares: Are they a good investment? And everything else to know about the vacation model - CBS News",
-      "search_snippet": "Mar 30, 2023 · Timeshare sellers often target consumers when they're already on vacation and offer incentives like free vacations or … Read more",
+      "url": "https://www.cbsnews.com/sanfrancisco/",
+      "title": "CBS Bay Area | Local Breaking News, Sports, Weather & Videos",
+      "search_snippet": "Strong winds and heavy rain brought down trees, flooded streets and disrupted traffic across San Francisco on Saturday, as …",
       "categories": [
         "rewards",
         "subscriptions",
-        "surveys"
+        "surveys",
+        "sweepstakes"
       ],
       "signup_pages_checked": [
         "https://www.cbsnews.com/cbslocal/",
@@ -23465,7 +23885,7 @@
       ],
       "phone_form_detected": false,
       "phone_forms": [],
-      "privacy_url": "https://www.viacomcbsprivacy.com/policy",
+      "privacy_url": "https://privacy.paramount.com/en/policy/",
       "privacy_policy_checked": true,
       "marketing_disclosure_patterns": [
         "share.{0,120}(marketing partners|advertising partners|third.party marketers|lead generators|advertisers)"
@@ -23481,7 +23901,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-20T18:01:34+00:00",
-      "last_seen": "2026-12-22T17:05:57+00:00",
+      "last_seen": "2026-12-27T16:30:54+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -23669,14 +24089,16 @@
     },
     {
       "domain": "chase.com",
-      "url": "https://www.chase.com/personal/investments/learning-and-insights/article/what-is-a-timeshare-and-is-it-worth-the-cost",
-      "title": "What Is a Timeshare, and Is It Worth the Cost? | Chase",
-      "search_snippet": "Nov 17, 2026 · A timeshare is basically a contract that gives you access to a vacation property during certain periods of the year. …",
+      "url": "https://www.chase.com",
+      "title": "Credit Card, Mortgage, Banking, Auto | Chase Online | Chase.com",
+      "search_snippet": "Secure log on. Enter user id and password.",
       "categories": [
+        "offers_and_samples",
         "rewards",
         "subscriptions"
       ],
       "signup_pages_checked": [
+        "https://www.chase.com",
         "https://www.chase.com/digital/resources/privacy-security",
         "https://www.chase.com/personal/credit-cards/ultimate-rewards",
         "https://www.chase.com/personal/credit-cards/ultimate-rewards#main",
@@ -23697,13 +24119,14 @@
       "qualified_phone_and_marketing_disclosure": false,
       "search_queries": [
         "mortgage quote phone number shared lenders marketing partners",
+        "online focus group participant phone number marketing",
         "rewards program registration phone number third party marketing",
         "timeshare presentation signup phone number marketing partners",
         "travel deals signup phone number third party offers"
       ],
       "http_status": 200,
       "first_seen": "2026-11-21T16:56:05+00:00",
-      "last_seen": "2026-12-26T15:54:53+00:00",
+      "last_seen": "2026-12-27T16:25:22+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -24372,7 +24795,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:50:49+00:00",
-      "last_seen": "2026-12-26T15:54:31+00:00",
+      "last_seen": "2026-12-27T16:29:47+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -24380,7 +24803,7 @@
       "domain": "cnbc.com",
       "url": "https://www.cnbc.com/markets/",
       "title": "Markets: Indexes, Bonds, Forex, Key Commodities, ETFs",
-      "search_snippet": "2 days ago · View up-to-date U.S. market and world market charts. Get the latest on world economy news and global markets in our …",
+      "search_snippet": "3 days ago · View up-to-date U.S. market and world market charts. Get the latest on world economy news and global markets in our …",
       "categories": [
         "ad_supported_media",
         "rewards",
@@ -24409,7 +24832,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:44:35+00:00",
-      "last_seen": "2026-12-26T15:49:15+00:00",
+      "last_seen": "2026-12-27T16:24:52+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -24439,7 +24862,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:44:34+00:00",
-      "last_seen": "2026-12-26T15:49:16+00:00",
+      "last_seen": "2026-12-27T16:24:52+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -24766,7 +25189,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-22T17:16:16+00:00",
-      "last_seen": "2026-12-24T16:43:45+00:00",
+      "last_seen": "2026-12-27T16:29:15+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -24794,7 +25217,7 @@
         "consumer survey panel sign up phone number marketing partners"
       ],
       "first_seen": "2026-11-11T20:11:10+00:00",
-      "last_seen": "2026-12-26T15:48:55+00:00",
+      "last_seen": "2026-12-27T16:24:31+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -24971,7 +25394,7 @@
         "product giveaway entry phone number promotional partners"
       ],
       "first_seen": "2026-11-11T20:11:12+00:00",
-      "last_seen": "2026-12-26T15:48:57+00:00",
+      "last_seen": "2026-12-27T16:24:37+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -25051,7 +25474,7 @@
         "consumer survey panel sign up phone number marketing partners"
       ],
       "first_seen": "2026-11-11T20:11:09+00:00",
-      "last_seen": "2026-12-26T15:48:59+00:00",
+      "last_seen": "2026-12-27T16:24:34+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -25148,11 +25571,14 @@
     },
     {
       "domain": "corp.dict.cn",
-      "url": "https://corp.dict.cn/product",
-      "title": "product是什么意思_product在线翻译_英语_读音_用法_例句_海词词典",
-      "search_snippet": "海词词典,最权威的学习词典,为您提供product的在线翻译,product是什么意思,product的真人发音,权威用法和精选例句等。",
-      "categories": [],
+      "url": "https://corp.dict.cn/lead",
+      "title": "lead是什么意思_lead在线翻译_英语_读音_用法_例句_海词词典",
+      "search_snippet": "She always takes the lead when we plan to do something. 我们不管打算做什么事的时候总由她来领头。 He's playing the lead in the …",
+      "categories": [
+        "rewards"
+      ],
       "signup_pages_checked": [
+        "https://corp.dict.cn/lead",
         "https://corp.dict.cn/product"
       ],
       "phone_form_detected": false,
@@ -25164,11 +25590,12 @@
       "privacy_evidence_excerpts": [],
       "qualified_phone_and_marketing_disclosure": false,
       "search_queries": [
+        "lead generation consumer offers phone number privacy policy",
         "product giveaway entry phone number promotional partners"
       ],
       "http_status": 200,
       "first_seen": "2026-12-16T04:26:48+00:00",
-      "last_seen": "2026-12-16T04:26:48+00:00",
+      "last_seen": "2026-12-27T16:26:51+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -25312,7 +25739,7 @@
       "domain": "costco.com",
       "url": "https://www.costco.com/",
       "title": "Welcome to Costco Wholesale",
-      "search_snippet": "3 days ago · Official website for Costsco Wholesale. Shop by departments, or search for specific item(s).",
+      "search_snippet": "6 days ago · Official website for Costsco Wholesale. Shop by departments, or search for specific item(s).",
       "categories": [
         "rewards",
         "subscriptions"
@@ -25334,7 +25761,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-29T18:02:36+00:00",
-      "last_seen": "2026-12-24T16:41:27+00:00",
+      "last_seen": "2026-12-27T16:26:43+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -25580,7 +26007,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:45:43+00:00",
-      "last_seen": "2026-12-26T15:50:27+00:00",
+      "last_seen": "2026-12-27T16:25:49+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -25718,9 +26145,9 @@
     },
     {
       "domain": "crazygames.com",
-      "url": "https://www.crazygames.com/",
-      "title": "Free Online Games, No Download | Play Now!",
-      "search_snippet": "4,500+ Free Online Games With New Ones Added Every Day. No Download Needed, Just Click And Play Instantly On CrazyGames.",
+      "url": "https://www.crazygames.com/t/car",
+      "title": "Car Games 🚗 Play on CrazyGames",
+      "search_snippet": "Race cars at high speeds and drift around tight corners in our complete collection of free online car games. Play now in your web …",
       "categories": [
         "rewards"
       ],
@@ -25740,7 +26167,7 @@
         "free samples sweepstakes signup"
       ],
       "first_seen": "2026-11-11T20:10:30+00:00",
-      "last_seen": "2026-12-26T15:48:03+00:00",
+      "last_seen": "2026-12-27T16:23:47+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -25795,7 +26222,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T03:09:00+00:00",
-      "last_seen": "2026-12-26T15:49:03+00:00",
+      "last_seen": "2026-12-27T16:24:42+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -25831,7 +26258,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T03:12:11+00:00",
-      "last_seen": "2026-12-26T15:54:00+00:00",
+      "last_seen": "2026-12-27T16:29:29+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -25953,7 +26380,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:50:12+00:00",
-      "last_seen": "2026-12-26T15:53:56+00:00",
+      "last_seen": "2026-12-27T16:29:21+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -25979,7 +26406,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:50:17+00:00",
-      "last_seen": "2026-12-26T15:54:05+00:00",
+      "last_seen": "2026-12-27T16:29:27+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -26189,7 +26616,7 @@
       "domain": "csrc.nist.gov",
       "url": "https://csrc.nist.gov/glossary/term/information",
       "title": "information - Glossary | CSRC",
-      "search_snippet": "An instance of an information type. Sources: NIST SP 800-30 Rev. 1 under Information from CNSSI 4009, FIPS 199 Any … Read more",
+      "search_snippet": "Any communication or representation of knowledge such as facts, data, or opinions in any medium or form, including textual, …",
       "categories": [
         "subscriptions"
       ],
@@ -26211,7 +26638,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-28T17:48:15+00:00",
-      "last_seen": "2026-12-23T16:52:16+00:00",
+      "last_seen": "2026-12-27T16:32:14+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -27017,19 +27444,21 @@
     },
     {
       "domain": "de.wikipedia.org",
-      "url": "https://de.wikipedia.org/wiki/Marketing",
-      "title": "Marketing – Wikipedia",
-      "search_snippet": "„Marketing ist die konzeptionelle, bewusst marktorientierte Unternehmensführung, die sämtliche Unternehmensaktivitäten an den …",
+      "url": "https://de.wikipedia.org/wiki/Information",
+      "title": "Information – Wikipedia",
+      "search_snippet": "Die Definition „Information ist die Teilmenge von Wissen, die von einer bestimmten Person oder Gruppe in einer konkreten Situation …",
       "categories": [
         "rewards"
       ],
       "signup_pages_checked": [
         "https://de.wikipedia.org/w/index.php?title=Brand&oldid=267297450",
         "https://de.wikipedia.org/w/index.php?title=Brand_(Oberpfalz)&oldid=269936601",
+        "https://de.wikipedia.org/w/index.php?title=Information&oldid=273285382",
         "https://de.wikipedia.org/w/index.php?title=Loyalit%C3%A4t&oldid=268599000",
         "https://de.wikipedia.org/w/index.php?title=Marketing&oldid=272203830",
         "https://de.wikipedia.org/wiki/Brand",
         "https://de.wikipedia.org/wiki/Brand_(Oberpfalz)",
+        "https://de.wikipedia.org/wiki/Information",
         "https://de.wikipedia.org/wiki/Loyalit%C3%A4t",
         "https://de.wikipedia.org/wiki/Marketing"
       ],
@@ -27043,12 +27472,13 @@
       "qualified_phone_and_marketing_disclosure": false,
       "search_queries": [
         "brand ambassador application phone number marketing partners",
+        "information provided to third party advertisers phone number consent",
         "loyalty program sign up telephone number promotional partners",
         "marketing partners may contact you by telephone privacy policy"
       ],
       "http_status": 200,
       "first_seen": "2026-11-15T16:36:08+00:00",
-      "last_seen": "2026-12-16T04:34:14+00:00",
+      "last_seen": "2026-12-27T16:32:12+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -27610,7 +28040,7 @@
         "request information form phone number sold shared advertisers"
       ],
       "first_seen": "2026-11-11T20:10:20+00:00",
-      "last_seen": "2026-12-26T15:49:42+00:00",
+      "last_seen": "2026-12-27T16:25:28+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -27724,7 +28154,7 @@
     {
       "domain": "discountbank.co.il",
       "url": "https://www.discountbank.co.il",
-      "title": "בנק דיסקונט לישראל | דיסקונט",
+      "title": "Home | Discount",
       "search_snippet": "Discount Bank offers a variety of options for credit: loans of various types and mortgages, which will help you fill them out the need …",
       "categories": [],
       "signup_pages_checked": [
@@ -27745,7 +28175,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-17T18:42:45+00:00",
-      "last_seen": "2026-12-26T15:50:45+00:00",
+      "last_seen": "2026-12-27T16:26:19+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -27771,7 +28201,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:45:48+00:00",
-      "last_seen": "2026-12-26T15:50:35+00:00",
+      "last_seen": "2026-12-27T16:26:01+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -28627,9 +29057,9 @@
     },
     {
       "domain": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/definition/product",
-      "title": "What is Product? Definition of Product, Product Meaning - The Economic Times",
-      "search_snippet": "2 days ago · A product is something people can see or use, made to satisfy what consumers want or need. It can be a tangible item, …",
+      "url": "https://economictimes.indiatimes.com/definition/debt",
+      "title": "What is Debt? Definition of Debt, Debt Meaning - The Economic Times",
+      "search_snippet": "20 hours ago · Debt is money borrowed by individuals, organizations, or governments, which must be repaid with interest within a …",
       "categories": [
         "ad_supported_media",
         "rewards",
@@ -28644,7 +29074,8 @@
         "https://economictimes.indiatimes.com/definition/brands",
         "https://economictimes.indiatimes.com/definition/category/Entertainment",
         "https://economictimes.indiatimes.com/definition/debt",
-        "https://economictimes.indiatimes.com/definition/product"
+        "https://economictimes.indiatimes.com/definition/product",
+        "https://economictimes.indiatimes.com/news/short-videos/all-4-army-jawans-rescued-from-jks-betar-river-after-joint-army-bro-operation/videoshow/137075852.cms"
       ],
       "phone_form_detected": false,
       "phone_forms": [],
@@ -28668,7 +29099,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:44:02+00:00",
-      "last_seen": "2026-12-26T15:48:24+00:00",
+      "last_seen": "2026-12-27T16:29:13+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -28773,7 +29204,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:48:09+00:00",
-      "last_seen": "2026-12-26T15:53:19+00:00",
+      "last_seen": "2026-12-27T16:28:50+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -29111,7 +29542,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-29T18:04:38+00:00",
-      "last_seen": "2026-12-26T15:53:26+00:00",
+      "last_seen": "2026-12-27T16:28:57+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -29294,7 +29725,7 @@
       "domain": "eia.gov",
       "url": "https://www.eia.gov/energyexplained/solar/",
       "title": "Solar explained - U.S. Energy Information Administration (EIA)",
-      "search_snippet": "People have used the sun's rays (solar radiation) for thousands of years for warmth and for drying food. Over time, we’ve developed … Read more",
+      "search_snippet": "People have used the sun's rays (solar radiation) for thousands of years for warmth and for drying food. Over time, we’ve developed …",
       "categories": [
         "surveys"
       ],
@@ -29322,7 +29753,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-16T19:46:41+00:00",
-      "last_seen": "2026-12-25T16:47:47+00:00",
+      "last_seen": "2026-12-27T16:28:22+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -29696,7 +30127,7 @@
         "sweepstakes entry form phone number sponsors marketing partners privacy policy"
       ],
       "first_seen": "2026-11-11T20:10:25+00:00",
-      "last_seen": "2026-12-26T15:47:20+00:00",
+      "last_seen": "2026-12-27T16:23:19+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -29780,7 +30211,7 @@
         "personal information sold for direct marketing phone number privacy policy"
       ],
       "first_seen": "2026-11-11T20:10:22+00:00",
-      "last_seen": "2026-12-26T15:49:41+00:00",
+      "last_seen": "2026-12-27T16:25:25+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -29805,6 +30236,32 @@
         "ation may be used or shared in this privacy policy. using reasonable measures to keep your information secure . never selling your information or sharing it with third parties for marketing purposes. only sharing your information in limited circumstances, such as to improve the wikimedia sites , to comply with the law , or to protect you and others . retaining your data for the shortest possible time that is consis"
       ],
       "qualified_phone_and_marketing_disclosure": false
+    },
+    {
+      "domain": "encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences-and-law/economics-business-and-labor/economics-terms-and-concepts/consumer",
+      "title": "Consumer | Encyclopedia.com",
+      "search_snippet": "May 23, 2018 · Mainstream economics is often defined as the subject that examines how scarce resources are allocated to …",
+      "categories": [],
+      "signup_pages_checked": [
+        "https://www.encyclopedia.com/social-sciences-and-law/economics-business-and-labor/economics-terms-and-concepts/consumer"
+      ],
+      "phone_form_detected": false,
+      "phone_forms": [],
+      "privacy_url": "https://www.encyclopedia.com/privacy",
+      "privacy_policy_checked": true,
+      "marketing_disclosure_patterns": [],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [],
+      "qualified_phone_and_marketing_disclosure": false,
+      "search_queries": [
+        "consumer survey panel sign up phone number marketing partners"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:24:37+00:00",
+      "last_seen": "2026-12-27T16:24:37+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
     },
     {
       "domain": "enfield-ct.gov",
@@ -29988,7 +30445,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:50:17+00:00",
-      "last_seen": "2026-12-26T15:54:03+00:00",
+      "last_seen": "2026-12-27T16:29:26+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -30548,6 +31005,42 @@
       "notes": ""
     },
     {
+      "domain": "exlirau.com",
+      "url": "https://www.exlirau.com/products/electric-coffee-mug-warmer-keep-every-sip-cozy",
+      "title": "exlirau",
+      "search_snippet": "Electric coffee mug warmer that keeps every sip cozy at your desk. A compact heated coaster base for tea and coffee cups, …",
+      "categories": [
+        "subscriptions"
+      ],
+      "signup_pages_checked": [
+        "https://www.exlirau.com/account/register",
+        "https://www.exlirau.com/pages/contact-us",
+        "https://www.exlirau.com/products/electric-coffee-mug-warmer-keep-every-sip-cozy"
+      ],
+      "phone_form_detected": false,
+      "phone_forms": [],
+      "privacy_url": "https://www.exlirau.com/pages/privacy-statement",
+      "privacy_policy_checked": true,
+      "marketing_disclosure_patterns": [
+        "(personal information|personal data|information|data).{0,100}sell",
+        "sell.{0,100}(personal information|personal data|information|data)"
+      ],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [
+        "log in create an account privacy statement privacy statement section 1 - what do we do with your information? when you purchase something from our store, as part of the buying and selling process, we collect the personal information you give us such as your name, address and email address. when you browse our store, we also automatically receive your computer’s internet protocol (ip) address in order to provide us with information that helps us lea",
+        "er more links log in create an account home shop about us contact track your order log in create an account privacy statement privacy statement section 1 - what do we do with your information? when you purchase something from our store, as part of the buying and selling process, we collect the personal information you give us such as your name, address and email address. when you browse our store, we also automatically receive your computer’s internet protocol (ip) address in order "
+      ],
+      "qualified_phone_and_marketing_disclosure": false,
+      "search_queries": [
+        "product giveaway entry phone number promotional partners"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:24:14+00:00",
+      "last_seen": "2026-12-27T16:24:14+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
       "domain": "experian.com",
       "url": "https://www.experian.com/",
       "title": "Experian: Credit Report, FICOÂ® Score & Financial Tools",
@@ -30582,7 +31075,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:50:14+00:00",
-      "last_seen": "2026-12-26T15:53:58+00:00",
+      "last_seen": "2026-12-27T16:29:23+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -30861,18 +31354,6 @@
           ]
         },
         {
-          "page_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fmarketplace%2Fsanfrancisco%2Fsearch%2F%3Fcategory_id%3D529595287638583%26query%3DEntertainment%26referral_ui_component%3Dcategory_menu_item",
-          "action": "",
-          "method": "POST",
-          "phone_fields": [
-            {
-              "name": "email",
-              "type": "text",
-              "label": "Email or mobile number"
-            }
-          ]
-        },
-        {
           "page_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fmarketplace%2Fitem%2F1030071629530311%2F%3Fref%3Dbrowse_tab%26referral_code%3Dmarketplace_top_picks%26referral_story_type%3Dtop_picks%26__tn__%3D%2521%253AD",
           "action": "",
           "method": "POST",
@@ -31027,9 +31508,21 @@
               "label": "Email or mobile number"
             }
           ]
+        },
+        {
+          "page_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fmarketplace%2Fsanfrancisco%2Fsearch%2F%3Fcategory_id%3D529595287638583%26query%3DEntertainment%26referral_ui_component%3Dcategory_menu_item",
+          "action": "",
+          "method": "POST",
+          "phone_fields": [
+            {
+              "name": "email",
+              "type": "text",
+              "label": "Email or mobile number"
+            }
+          ]
         }
       ],
-      "privacy_url": "https://www.facebook.com/recover/initiate/?privacy_mutation_token=eyJ0eXBlIjo1LCJjcmVhdGlvbl90aW1lIjoxNzk4MzAwMTUxfQ%3D%3D&ars=facebook_login&next=https%3A%2F%2Fwww.facebook.com%2Fmarketplace%2Fsanfrancisco%2Fsearch%2F%3Fcategory_id%3D529595287638583%26query%3DEntertainment%26referral_ui_component%3Dcategory_menu_item",
+      "privacy_url": "https://www.facebook.com/recover/initiate/?privacy_mutation_token=eyJ0eXBlIjo1LCJjcmVhdGlvbl90aW1lIjoxNzk4Mzg4Njg5fQ%3D%3D&ars=facebook_login&next=https%3A%2F%2Fwww.facebook.com%2Fmarketplace%2Fsanfrancisco%2Fsearch%2F%3Fcategory_id%3D529595287638583%26query%3DEntertainment%26referral_ui_component%3Dcategory_menu_item",
       "privacy_policy_checked": true,
       "marketing_disclosure_patterns": [],
       "explicit_telemarketing_terms": [],
@@ -31042,7 +31535,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:44:34+00:00",
-      "last_seen": "2026-12-26T15:49:13+00:00",
+      "last_seen": "2026-12-27T16:24:50+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -31196,7 +31689,7 @@
     },
     {
       "domain": "fidelity.com",
-      "url": "https://www.fidelity.com/learning-center/personal-finance/what-is-a-mortgage",
+      "url": "https://www.fidelity.com:443/learning-center/personal-finance/what-is-a-mortgage",
       "title": "What is a mortgage and how does it work? | Fidelity",
       "search_snippet": "Sep 28, 2026 · Learn how mortgages work. A mortgage is a loan used to purchase a home or other type of real estate. In a …",
       "categories": [
@@ -31225,7 +31718,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:47:27+00:00",
-      "last_seen": "2026-12-26T15:52:42+00:00",
+      "last_seen": "2026-12-27T16:28:07+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -31697,7 +32190,7 @@
       "domain": "forbes.com",
       "url": "https://www.forbes.com/quotes/",
       "title": "Quote Of The Day | Forbes Quotes",
-      "search_snippet": "Feeling gratitude and not expressing it is like wrapping a present and not giving it. What we want as human beings is choice and …",
+      "search_snippet": "Quote Of The Day Thoughts On The Business Of Life Dec 23, 2026 “ It’s not enough to be busy; so are the ants. The question is: …",
       "categories": [
         "subscriptions"
       ],
@@ -31726,7 +32219,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:46:40+00:00",
-      "last_seen": "2026-12-26T15:51:30+00:00",
+      "last_seen": "2026-12-27T16:27:01+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -31774,7 +32267,7 @@
         "survey participant registration telephone number lead generation"
       ],
       "first_seen": "2026-11-11T20:10:10+00:00",
-      "last_seen": "2026-12-26T15:49:20+00:00",
+      "last_seen": "2026-12-27T16:24:56+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -33300,7 +33793,7 @@
       "domain": "geico.com",
       "url": "https://www.geico.com/",
       "title": "An Insurance Company For Your Car And More | GEICO",
-      "search_snippet": "Get a quote for car, home, renters, motorcycle and business insurance with GEICO. Bundle your policies to save, and manage …",
+      "search_snippet": "From car insurance to home insurance and more, GEICO offers reliable coverage that fits your needs. Plus, you can bundle …",
       "categories": [],
       "signup_pages_checked": [
         "https://www.geico.com/",
@@ -33329,7 +33822,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:47:00+00:00",
-      "last_seen": "2026-12-24T16:42:18+00:00",
+      "last_seen": "2026-12-27T16:27:46+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -34438,7 +34931,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:46:34+00:00",
-      "last_seen": "2026-12-26T15:51:24+00:00",
+      "last_seen": "2026-12-27T16:26:57+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -34956,6 +35449,7 @@
       "categories": [],
       "signup_pages_checked": [
         "https://grotebrandvandaag.nl/",
+        "https://grotebrandvandaag.nl/contact.php",
         "https://grotebrandvandaag.nl/incident.php?d=2026-11-30&m=0954-deventer-essenstraat",
         "https://grotebrandvandaag.nl/incident.php?d=2026-12-18&m=0334-deventer-duisburgstraat",
         "https://grotebrandvandaag.nl/plaats.php?plaats=deventer"
@@ -34973,7 +35467,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-30T22:52:37+00:00",
-      "last_seen": "2026-12-18T16:00:00+00:00",
+      "last_seen": "2026-12-27T16:31:36+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -35198,8 +35692,9 @@
       "domain": "harvardhealth.org",
       "url": "https://www.harvardhealth.org:443/",
       "title": "Health Information and Medical Information - Harvard Health",
-      "search_snippet": "Find the best information about living a healthier life from the trusted medical team at Harvard Medical School. Trusted advice for a … Read more",
+      "search_snippet": "Find the best information about living a healthier life from the trusted medical team at Harvard Medical School. Trusted advice for a …",
       "categories": [
+        "ad_supported_media",
         "offers_and_samples",
         "subscriptions",
         "surveys"
@@ -35228,7 +35723,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-12-05T18:18:38+00:00",
-      "last_seen": "2026-12-13T01:25:27+00:00",
+      "last_seen": "2026-12-27T16:29:43+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -35270,7 +35765,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:44:21+00:00",
-      "last_seen": "2026-12-26T15:49:02+00:00",
+      "last_seen": "2026-12-27T16:24:39+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -35692,7 +36187,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-13T17:23:01+00:00",
-      "last_seen": "2026-12-26T15:54:24+00:00",
+      "last_seen": "2026-12-27T16:29:41+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -36400,6 +36895,40 @@
       "notes": ""
     },
     {
+      "domain": "homeloanserv.com",
+      "url": "https://homeloanserv.com/Account/Login?ReturnUrl=%2F",
+      "title": "HomeLoanServ",
+      "search_snippet": "It's time for many homeowners insurance policies to renew. Please contact your agent and verify that they have HomeLoanServ …",
+      "categories": [],
+      "signup_pages_checked": [
+        "https://homeloanserv.com/Account/Login?ReturnUrl=%2F"
+      ],
+      "phone_form_detected": false,
+      "phone_forms": [],
+      "privacy_url": "https://info.homeloanserv.com/privacy-policy/",
+      "privacy_policy_checked": true,
+      "marketing_disclosure_patterns": [
+        "(personal information|personal data|information|data).{0,100}sell",
+        "(telephone|phone|text|sms).{0,100}(marketing|promotional|solicitation)",
+        "sell.{0,100}(personal information|personal data|information|data)"
+      ],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [
+        "riers are not liable for delayed or undelivered messages. your consent is not a condition of receiving any services or completing your mortgage application. homeloan serv will not sell, share, or disclose your personal information to third parties for marketing or any other non-regulated purposes. text messaging will never be used for promotional or unrelated communications. you may opt out of text message communications at any time by replying s",
+        "y under probate code sections 4000-4465 may submit a request on your behalf. to designate an authorized agent, please contact us at our contact page . 15.4 “sales” or “sharing” of information . we may “sell” or “share” personal information through the use of analytics-related cookies and pixels on our website. you may adjust your cookie preferences on your device or remove them by adjusting your browser or devices preferen",
+        "completing your mortgage application. homeloan serv will not sell, share, or disclose your personal information to third parties for marketing or any other non-regulated purposes. text messaging will never be used for promotional or unrelated communications. you may opt out of text message communications at any time by replying stop to any message you receive or by contacting our customer service team at 800-526-7145 or support@ homeloanserv.com"
+      ],
+      "qualified_phone_and_marketing_disclosure": false,
+      "search_queries": [
+        "mortgage quote phone number shared lenders marketing partners"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:28:14+00:00",
+      "last_seen": "2026-12-27T16:28:14+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
       "domain": "homeofva.org",
       "url": "https://homeofva.org/",
       "title": "Home of VA - Housing Opportunities Made Equal HOME of VA",
@@ -36963,7 +37492,7 @@
       "domain": "iciba.com",
       "url": "https://www.iciba.com/word",
       "title": "在线翻译是什么意思_在线翻译的翻译_音标_读音_用法_例句_爱词霸在线词典",
-      "search_snippet": "A survey by Barna research group found the top reason given by Americans for the fake news phenomenon is “reader error”, more … Read more",
+      "search_snippet": "She found she did spend a lot less money because it is incredibly hard to predict how much cash one is going to need—she was …",
       "categories": [
         "surveys"
       ],
@@ -36981,6 +37510,7 @@
       "search_queries": [
         "brand ambassador application phone number marketing partners",
         "career training inquiry phone number third party marketing",
+        "cash prize sweepstakes phone number lead generation",
         "financial services lead form phone number third party marketing",
         "get paid surveys phone number privacy policy marketing partners",
         "paid survey registration mobile phone number third parties",
@@ -36992,7 +37522,43 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T03:13:38+00:00",
-      "last_seen": "2026-12-20T15:21:58+00:00",
+      "last_seen": "2026-12-27T16:23:41+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "domain": "idahohousing.com",
+      "url": "https://www.idahohousing.com/homebuyers/home-loans/",
+      "title": "Home Loans - Idaho Housing and Finance Association",
+      "search_snippet": "To learn more about eligibility, the lowest financing rates in Idaho, and down payment and closing cost assistance, connect with one …",
+      "categories": [],
+      "signup_pages_checked": [
+        "https://www.idahohousing.com/homebuyers/home-loans/",
+        "https://www.idahohousing.com/renters/",
+        "https://www.idahohousing.com/renters/rental-assistance/"
+      ],
+      "phone_form_detected": false,
+      "phone_forms": [],
+      "privacy_url": "https://www.idahohousing.com/privacy-policy/",
+      "privacy_policy_checked": true,
+      "marketing_disclosure_patterns": [
+        "(personal information|personal data|information|data).{0,100}sell",
+        "(telephone|phone|text|sms).{0,100}(marketing|promotional|solicitation)",
+        "sell.{0,100}(personal information|personal data|information|data)"
+      ],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [
+        " delayed or undelivered messages. your consent is not a condition of receiving any services or completing your mortgage application. idaho housing and finance association will not sell, share, or disclose your personal information to third parties for marketing or any other non-regulated purposes. text messaging will never be used for promotional or unrelated communications. you may opt out of text message communications at any time by replying s",
+        "y under probate code sections 4000-4465 may submit a request on your behalf. to designate an authorized agent, please contact us at our contact page . 15.4 “sales” or “sharing” of information . we may “sell” or “share” personal information through the use of analytics-related cookies and pixels on our website. you may adjust your cookie preferences on your device or remove them by adjusting your browser or devices preferen",
+        " application. idaho housing and finance association will not sell, share, or disclose your personal information to third parties for marketing or any other non-regulated purposes. text messaging will never be used for promotional or unrelated communications. you may opt out of text message communications at any time by replying stop to any message you receive or by contacting our customer service team at 800-526-7145 or support@ homeloanserv.com"
+      ],
+      "qualified_phone_and_marketing_disclosure": false,
+      "search_queries": [
+        "mortgage quote phone number shared lenders marketing partners"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:28:13+00:00",
+      "last_seen": "2026-12-27T16:28:13+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -37128,7 +37694,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:51:17+00:00",
-      "last_seen": "2026-12-26T15:55:02+00:00",
+      "last_seen": "2026-12-27T16:30:35+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -37354,7 +37920,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:44:05+00:00",
-      "last_seen": "2026-12-26T15:48:33+00:00",
+      "last_seen": "2026-12-27T16:24:21+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -37424,7 +37990,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:44:04+00:00",
-      "last_seen": "2026-12-26T15:48:35+00:00",
+      "last_seen": "2026-12-27T16:24:19+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -37656,6 +38222,42 @@
       "http_status": 200,
       "first_seen": "2026-11-23T21:40:53+00:00",
       "last_seen": "2026-11-29T18:07:50+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "domain": "invaluable.com",
+      "url": "https://www.invaluable.com:443/radios/sc-DJR5HUVISJ/",
+      "title": "Broadcast & Electric Radios for Sale | Online Auctions: Rare Vintage Radios",
+      "search_snippet": "Shop our selection of Radios from the world's premier auctions and galleries. Research past prices of Radios to buy or bid …",
+      "categories": [
+        "ad_supported_media"
+      ],
+      "signup_pages_checked": [
+        "https://www.invaluable.com:443/auction-house/apple-tree-auction-center-0y10uma18q",
+        "https://www.invaluable.com:443/radios/sc-DJR5HUVISJ/",
+        "https://www.invaluable.com:443/registers/sc-OT231W7ICE/"
+      ],
+      "phone_form_detected": false,
+      "phone_forms": [],
+      "privacy_url": "https://www.invaluable.com:443/inv/agreements/privacy-policy/",
+      "privacy_policy_checked": true,
+      "marketing_disclosure_patterns": [
+        "(personal information|personal data|information|data).{0,100}sell",
+        "sell.{0,100}(personal information|personal data|information|data)"
+      ],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [
+        " information sold with the category of third – party recipients and a list of the categories of personal information that we disclosed for a business purpose ; request that we not sell your personal information ; and request that we delete (and direct our service providers to delete) your personal information (subject to certain exceptions). if you have questions about your ccpa rights, please email us at privacy@invaluable.co",
+        "uring the prior twelve ( 12 ) months, including a list of the categories of personal information sold with the category of third – party recipients and a list of the categories of personal information that we disclosed for a business purpose ; request that we not sell your personal information ; and request that we delete (and direct our service providers to delete) your personal information (subject to certain exceptions). if you have questions about your ccpa rights, please email u"
+      ],
+      "qualified_phone_and_marketing_disclosure": false,
+      "search_queries": [
+        "event ticket giveaway phone number sponsors marketing"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:30:22+00:00",
+      "last_seen": "2026-12-27T16:30:22+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -38725,7 +39327,7 @@
       "domain": "kiplinger.com",
       "url": "https://www.kiplinger.com/coupons",
       "title": "The Latest Coupons and Promo Codes",
-      "search_snippet": "Catch the best deals available with our 84 live mobile and wireless promo codes, SIM-only offers, phone contract promotions, and …",
+      "search_snippet": "Catch the best deals available with our 83 live mobile and wireless promo codes, SIM-only offers, phone contract promotions, and …",
       "categories": [
         "ad_supported_media",
         "offers_and_samples",
@@ -38735,6 +39337,7 @@
       "signup_pages_checked": [
         "https://incogni.com/?irclickid=QKWTy6S-8xyZWDuxg3VtIRv9UkrTVExMgzFizs0&utm_medium=10132&utm_campaign=Future%20Publishing%20Ltd%20Savings&utm_source=Impact&irgwc=1&afsrc=1",
         "https://incogni.com/?irclickid=VimUh-SP9xyZUoZxNFQQBycPUkrWeORUMyZX2k0&utm_medium=10132&utm_campaign=Future%20Publishing%20Ltd%20Savings&utm_source=Impact&irgwc=1&afsrc=1",
+        "https://incogni.com/?irclickid=zTM1kB0UmxyeTFhwwy3iv01dUkrTFRxEgWuQ0Q0&utm_medium=10132&utm_campaign=Future%20Publishing%20Ltd%20Savings&utm_source=Impact&irgwc=1&afsrc=1",
         "https://www.kiplinger.com/",
         "https://www.kiplinger.com/coupons",
         "https://www.kiplinger.com/personal-finance/gadgets/apple-ai-settlement-payout-iphone-users-may-qualify",
@@ -38766,7 +39369,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-12-17T16:00:09+00:00",
-      "last_seen": "2026-12-24T16:40:59+00:00",
+      "last_seen": "2026-12-27T16:26:00+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -38849,14 +39452,17 @@
     },
     {
       "domain": "koolearn.com",
-      "url": "https://koolearn.com/dict/wd_36370.html",
-      "title": "credit是什么意思_credit怎么读_credit翻译_用法_发音_词组_同反义词_信誉_信用-新东方在线英语词典",
-      "search_snippet": "credit是什么意思？ credit怎么读？ 新东方在线字典为用户提供单词credit的释义、credit的音标和发音、credit的用法、例句、词组、词 …",
-      "categories": [],
+      "url": "https://koolearn.com/dict/wd_85294.html",
+      "title": "lead是什么意思_lead怎么读_lead翻译_用法_发音_词组_同反义词_领导-新东方在线英语词典",
+      "search_snippet": "a position of leadership (especially in the phrase `take the lead') \"he takes the lead in any group\"; \"we were just waiting for someone …",
+      "categories": [
+        "rewards"
+      ],
       "signup_pages_checked": [
         "https://koolearn.com/dict/wd_107670.html",
         "https://koolearn.com/dict/wd_36370.html",
         "https://koolearn.com/dict/wd_39531.html",
+        "https://koolearn.com/dict/wd_85294.html",
         "https://www.koolearn.com/about/lianxi/"
       ],
       "phone_form_detected": false,
@@ -38870,11 +39476,12 @@
       "search_queries": [
         "credit card offers phone number marketing partners privacy policy",
         "debt relief quote phone number marketing partners",
+        "lead generation consumer offers phone number privacy policy",
         "paid survey registration mobile phone number third parties"
       ],
       "http_status": 200,
       "first_seen": "2026-12-02T07:06:27+00:00",
-      "last_seen": "2026-12-18T15:58:09+00:00",
+      "last_seen": "2026-12-27T16:26:54+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -39131,7 +39738,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-12-19T15:11:30+00:00",
-      "last_seen": "2026-12-19T15:11:30+00:00",
+      "last_seen": "2026-12-27T16:31:06+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -40772,7 +41379,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:51:41+00:00",
-      "last_seen": "2026-12-26T15:55:24+00:00",
+      "last_seen": "2026-12-27T16:30:52+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -40870,7 +41477,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-13T17:23:31+00:00",
-      "last_seen": "2026-12-26T15:54:32+00:00",
+      "last_seen": "2026-12-27T16:30:00+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -41107,7 +41714,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-20T17:56:47+00:00",
-      "last_seen": "2026-12-24T16:40:31+00:00",
+      "last_seen": "2026-12-27T16:25:33+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -42475,7 +43082,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:50:29+00:00",
-      "last_seen": "2026-12-26T15:54:21+00:00",
+      "last_seen": "2026-12-27T16:29:38+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -42507,7 +43114,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:50:32+00:00",
-      "last_seen": "2026-12-26T15:54:28+00:00",
+      "last_seen": "2026-12-27T16:29:44+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -42836,7 +43443,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-12-19T15:11:27+00:00",
-      "last_seen": "2026-12-19T15:11:27+00:00",
+      "last_seen": "2026-12-27T16:31:00+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -42959,7 +43566,7 @@
         "survey participant registration telephone number lead generation"
       ],
       "first_seen": "2026-11-11T20:10:12+00:00",
-      "last_seen": "2026-12-25T16:44:17+00:00",
+      "last_seen": "2026-12-27T16:24:59+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -43666,7 +44273,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:47:24+00:00",
-      "last_seen": "2026-12-26T15:52:33+00:00",
+      "last_seen": "2026-12-27T16:28:00+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -44505,7 +45112,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T03:11:33+00:00",
-      "last_seen": "2026-12-26T15:53:17+00:00",
+      "last_seen": "2026-12-27T16:28:43+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -44513,7 +45120,7 @@
       "domain": "movingplace.com",
       "url": "https://www.movingplace.com/",
       "title": "Compare & Book Full-Service Movers | MovingPlace",
-      "search_snippet": "Within 50 miles of Los Angeles · local rates typically range $75–$120/hr, depending on crew size and distance. Skip the back-and …",
+      "search_snippet": "Vetted pros, real prices and zero unsolicited calls. Trusted for over a million moves. Why book with MovingPlace? Moving cross …",
       "categories": [
         "lead_generation",
         "surveys"
@@ -44540,7 +45147,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-17T18:44:21+00:00",
-      "last_seen": "2026-12-24T16:43:28+00:00",
+      "last_seen": "2026-12-27T16:28:46+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -44618,7 +45225,7 @@
         "online focus group participant phone number marketing"
       ],
       "first_seen": "2026-11-11T20:10:35+00:00",
-      "last_seen": "2026-12-26T15:48:04+00:00",
+      "last_seen": "2026-12-27T16:25:04+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -44886,7 +45493,7 @@
       "domain": "music.youtube.com",
       "url": "https://music.youtube.com/radio",
       "title": "Your browser is deprecated. Please upgrade.",
-      "search_snippet": "With the YouTube Music app, enjoy over 100 million songs at your fingertips, plus albums, playlists, remixes, music videos, live … Read more",
+      "search_snippet": "With the YouTube Music app, enjoy over 100 million songs at your fingertips, plus albums, playlists, remixes, music videos, live …",
       "categories": [],
       "signup_pages_checked": [
         "https://music.youtube.com/radio"
@@ -44904,7 +45511,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:51:25+00:00",
-      "last_seen": "2026-12-22T17:06:13+00:00",
+      "last_seen": "2026-12-27T16:30:46+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -45266,8 +45873,8 @@
     },
     {
       "domain": "myinstants.com",
-      "url": "https://www.myinstants.com/en/index/de/",
-      "title": "Myinstants | The largest instant sound buttons website in Germany!",
+      "url": "https://www.myinstants.com/en/index/us/",
+      "title": "Myinstants | The largest instant sound buttons website in United States!",
       "search_snippet": "Myinstants is where you discover funny instant sound buttons from United States. HAVE FUN!",
       "categories": [],
       "signup_pages_checked": [
@@ -45291,7 +45898,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T03:08:43+00:00",
-      "last_seen": "2026-12-23T16:46:35+00:00",
+      "last_seen": "2026-12-27T16:24:22+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -45683,7 +46290,7 @@
       "domain": "mytuner-radio.com",
       "url": "https://mytuner-radio.com/radio/",
       "title": "Listen to Live Radio Stations",
-      "search_snippet": "Listen to your favorite AM, FM, and online radio stations with one click. myTuner brings you over 50,000 radio broadcasters from all …",
+      "search_snippet": "Listen to your favorite radio station or discover new ones with one simple click. myTuner brings you over 50,000 radio stations from …",
       "categories": [],
       "signup_pages_checked": [
         "https://mytuner-radio.com/contact-us/",
@@ -45710,7 +46317,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:51:24+00:00",
-      "last_seen": "2026-12-26T15:55:19+00:00",
+      "last_seen": "2026-12-27T16:30:45+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -45899,7 +46506,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-12-19T15:11:20+00:00",
-      "last_seen": "2026-12-19T15:11:20+00:00",
+      "last_seen": "2026-12-27T16:30:50+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -46221,7 +46828,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T03:11:59+00:00",
-      "last_seen": "2026-12-26T15:53:53+00:00",
+      "last_seen": "2026-12-27T16:29:14+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -46472,9 +47079,9 @@
     },
     {
       "domain": "newsbreak.com",
-      "url": "https://www.newsbreak.com/chantilly-va",
-      "title": "Chantilly, VA Local News and More | NewsBreak",
-      "search_snippet": "Stay updated with the latest Chantilly, VA local news, trending, crime map, sports, celebrity updates, stock market trends, and more.",
+      "url": "https://www.newsbreak.com/san-jose-ca",
+      "title": "San Jose, CA Local News and More | NewsBreak",
+      "search_snippet": "Stay updated with the latest San Jose, CA local news, trending, crime map, sports, celebrity updates, stock market trends, and more.",
       "categories": [
         "ad_supported_media",
         "rewards",
@@ -46519,6 +47126,7 @@
         "https://www.newsbreak.com/news/5064879728588-this-california-hospital-overlooking-the-pacific-ocean-is-once-again-at-the-top-of-orange-county-s-hospital-rankings",
         "https://www.newsbreak.com/news/5071503531500-san-angelo-blue-santa-event-leaves-families-smiling",
         "https://www.newsbreak.com/news/5083408681001-utica-nursing-home-worker-charged-following-assault-investigation-police-say",
+        "https://www.newsbreak.com/news/5091463573439-few-people-realize-california-is-home-to-one-of-america-s-largest-islamic-centers-spanning-123-000-square-feet",
         "https://www.newsbreak.com/newton-ma",
         "https://www.newsbreak.com/philadelphia-pa",
         "https://www.newsbreak.com/prestonsburg-ky",
@@ -46526,6 +47134,7 @@
         "https://www.newsbreak.com/rome-ny",
         "https://www.newsbreak.com/san-angelo-tx",
         "https://www.newsbreak.com/san-jos-spotlight-510761/5076578707923-sunnyvale-residents-question-city-s-revised-sports-priorities",
+        "https://www.newsbreak.com/san-jos-spotlight-510761/5092343792176-san-jose-shutters-sanctioned-sleeping-site-for-homeless-residents",
         "https://www.newsbreak.com/san-jose-ca",
         "https://www.newsbreak.com/santa-rosa-nm",
         "https://www.newsbreak.com/simpsonville-sc",
@@ -46560,7 +47169,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:51:39+00:00",
-      "last_seen": "2026-12-23T16:51:33+00:00",
+      "last_seen": "2026-12-27T16:31:18+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -47461,7 +48070,7 @@
       "domain": "npr.org",
       "url": "https://www.npr.org/sections/education",
       "title": "Education : NPR",
-      "search_snippet": "1 day ago · Follow NPR Education for reporting on learning, parenting, teaching innovations, school equity, changes at the U.S. … Read more",
+      "search_snippet": "Follow NPR Education for reporting on learning, parenting, teaching innovations, school equity, changes at the U.S. Education …",
       "categories": [
         "ad_supported_media",
         "rewards",
@@ -47500,7 +48109,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-16T19:46:50+00:00",
-      "last_seen": "2026-12-25T16:48:24+00:00",
+      "last_seen": "2026-12-27T16:28:53+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -47851,7 +48460,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:44:02+00:00",
-      "last_seen": "2026-12-26T15:48:32+00:00",
+      "last_seen": "2026-12-27T16:24:17+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -48107,7 +48716,7 @@
       "domain": "onlineis.com",
       "url": "https://www.onlineis.com/",
       "title": "ONLINE IS | HomeONLINE IS",
-      "search_snippet": "ONLINE provides several industry-specific decision-making tools, delivered via the internet, which are aimed at helping our clients … Read more",
+      "search_snippet": "ONLINE provides several industry-specific decision-making tools, delivered via the internet, which are aimed at helping our clients …",
       "categories": [
         "subscriptions"
       ],
@@ -48136,7 +48745,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-13T17:19:07+00:00",
-      "last_seen": "2026-12-25T16:44:38+00:00",
+      "last_seen": "2026-12-27T16:25:19+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -48565,7 +49174,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:44:20+00:00",
-      "last_seen": "2026-12-26T15:49:06+00:00",
+      "last_seen": "2026-12-27T16:24:43+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -48737,7 +49346,7 @@
       "domain": "pandora.com",
       "url": "https://www.pandora.com",
       "title": "Music and Podcasts, Free and On-Demand | Pandora",
-      "search_snippet": "Play the songs, albums, playlists and podcasts you love on the all-new Pandora. Sign up for a subscription plan to stream ad-free … Read more",
+      "search_snippet": "Play the songs, albums, playlists and podcasts you love on the all-new Pandora. Sign up for a subscription plan to stream ad-free …",
       "categories": [],
       "signup_pages_checked": [
         "https://www.pandora.com"
@@ -48755,7 +49364,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T03:13:04+00:00",
-      "last_seen": "2026-12-23T16:51:31+00:00",
+      "last_seen": "2026-12-27T16:30:47+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -48796,6 +49405,35 @@
       "http_status": 200,
       "first_seen": "2026-12-18T15:58:13+00:00",
       "last_seen": "2026-12-18T15:58:13+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "domain": "parkshorewealth.com",
+      "url": "https://www.parkshorewealth.com/",
+      "title": "Parkshore Wealth Management  |  Financial Planner Roseville CA",
+      "search_snippet": "We help you understand how your goals and finances can work together. Your financial plan is designed for the long term. We watch …",
+      "categories": [
+        "subscriptions"
+      ],
+      "signup_pages_checked": [
+        "https://www.parkshorewealth.com/",
+        "https://www.parkshorewealth.com/contact"
+      ],
+      "phone_form_detected": false,
+      "phone_forms": [],
+      "privacy_url": "https://www.parkshorewealth.com/privacy",
+      "privacy_policy_checked": true,
+      "marketing_disclosure_patterns": [],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [],
+      "qualified_phone_and_marketing_disclosure": false,
+      "search_queries": [
+        "financial services lead form phone number third party marketing"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:29:33+00:00",
+      "last_seen": "2026-12-27T16:29:33+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -48938,7 +49576,7 @@
       "domain": "pch.com",
       "url": "https://www.pch.com/",
       "title": "Publishers Clearing House: Online Sweepstakes & Prizes Since 1967",
-      "search_snippet": "Publishers Clearing House has awarded over $492 million to real winners since 1967. Enter for your chance to win cash, cars, and … Read more",
+      "search_snippet": "Publishers Clearing House has awarded over $492 million to real winners since 1967. Enter for your chance to win cash, cars, and …",
       "categories": [
         "ad_supported_media",
         "rewards",
@@ -48975,7 +49613,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-24T20:15:22+00:00",
-      "last_seen": "2026-12-23T16:45:27+00:00",
+      "last_seen": "2026-12-27T16:23:26+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -49081,7 +49719,7 @@
       "domain": "personal.com.ar",
       "url": "https://www.personal.com.ar/",
       "title": "Personal | Telefonía Móvil & Internet en tu Hogar",
-      "search_snippet": "¡La mejor telefonía móvil & internet WiFi (ex Fibertel)! Encontrá ofertas de internet para tu hogar y telefonía móvil con Personal. … Read more",
+      "search_snippet": "Encontrá ofertas de internet para tu hogar y telefonía móvil con Personal. Contratá hoy y disfrutá de beneficios exclusivos por tener …",
       "categories": [],
       "signup_pages_checked": [
         "https://www.personal.com.ar/",
@@ -49100,7 +49738,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-16T19:49:23+00:00",
-      "last_seen": "2026-12-25T16:51:40+00:00",
+      "last_seen": "2026-12-27T16:31:50+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -49551,7 +50189,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T17:42:23+00:00",
-      "last_seen": "2026-12-26T15:50:07+00:00",
+      "last_seen": "2026-12-27T16:25:33+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -49827,7 +50465,7 @@
         "online focus group participant phone number marketing"
       ],
       "first_seen": "2026-11-11T20:10:28+00:00",
-      "last_seen": "2026-12-26T15:48:02+00:00",
+      "last_seen": "2026-12-27T16:23:53+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -50501,7 +51139,7 @@
       "domain": "principal.com",
       "url": "https://www.principal.com/",
       "title": "Retirement, Investments, and Insurance | Principal",
-      "search_snippet": "Find a financial professional Meet your money goals with a partner in your area. Talk with your financial professional about Principal …",
+      "search_snippet": "Retirement plans Get the most out of your employer-sponsored retirement plans, including a 401 (k). Annuities Use a guaranteed …",
       "categories": [
         "ad_supported_media"
       ],
@@ -50521,7 +51159,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-22T17:21:25+00:00",
-      "last_seen": "2026-11-22T17:21:25+00:00",
+      "last_seen": "2026-12-27T16:29:35+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -51372,7 +52010,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:51:19+00:00",
-      "last_seen": "2026-12-26T15:55:05+00:00",
+      "last_seen": "2026-12-27T16:30:37+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -51565,7 +52203,7 @@
       "domain": "ramotion.com",
       "url": "https://www.ramotion.com/blog/what-is-brand/",
       "title": "What is a Brand? Definition and Examples | Ramotion",
-      "search_snippet": "Dec 8, 2026 · A brand is the collective perception people form of a company, person, product, or service through its identity, values, …",
+      "search_snippet": "Dec 8, 2026 · What is a brand? Let’s explore its core elements and the importance of a brand in changing consumer perception and …",
       "categories": [
         "rewards",
         "subscriptions"
@@ -51588,7 +52226,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T17:48:21+00:00",
-      "last_seen": "2026-12-26T15:55:49+00:00",
+      "last_seen": "2026-12-27T16:31:38+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -51709,7 +52347,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:51:11+00:00",
-      "last_seen": "2026-12-26T15:54:49+00:00",
+      "last_seen": "2026-12-27T16:30:14+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -51774,7 +52412,7 @@
       "domain": "realtor.moving.com",
       "url": "https://realtor.moving.com/",
       "title": "Moving and Storage, Find a Mover, Truck Rental and More  REALTOR.com.",
-      "search_snippet": "Not ready for a moving quote just yet? Our moving cost calculator will estimate the cost of your upcoming move. Find the right … Read more",
+      "search_snippet": "Not ready for a moving quote just yet? Our moving cost calculator will estimate the cost of your upcoming move. Find the right …",
       "categories": [
         "ad_supported_media",
         "offers_and_samples"
@@ -51805,7 +52443,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-20T17:59:49+00:00",
-      "last_seen": "2026-12-23T16:49:56+00:00",
+      "last_seen": "2026-12-27T16:28:42+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -51909,7 +52547,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T17:47:23+00:00",
-      "last_seen": "2026-12-26T15:54:47+00:00",
+      "last_seen": "2026-12-27T16:30:10+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -52397,7 +53035,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-19T18:26:42+00:00",
-      "last_seen": "2026-12-26T15:49:29+00:00",
+      "last_seen": "2026-12-27T16:25:20+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -52540,6 +53178,32 @@
       "notes": ""
     },
     {
+      "domain": "roseville.ca.gov",
+      "url": "https://www.roseville.ca.gov/departments/finance/financial_transparency/index.php",
+      "title": "City of Roseville",
+      "search_snippet": "Jul 1, 2026 · The following downloadable files are provided to meet a high standard for financial transparency.",
+      "categories": [],
+      "signup_pages_checked": [
+        "https://www.roseville.ca.gov/departments/finance/financial_transparency/index.php"
+      ],
+      "phone_form_detected": false,
+      "phone_forms": [],
+      "privacy_url": "https://www.roseville.ca.gov/departments/finance/financial_transparency/privacy_policy/index.php",
+      "privacy_policy_checked": false,
+      "marketing_disclosure_patterns": [],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [],
+      "qualified_phone_and_marketing_disclosure": false,
+      "search_queries": [
+        "financial services lead form phone number third party marketing"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:29:31+00:00",
+      "last_seen": "2026-12-27T16:29:31+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
       "domain": "royalpalmmarketing.com",
       "url": "https://royalpalmmarketing.com/",
       "title": "Marketing Agency in Ankeny, Iowa | Royal Palm Marketing",
@@ -52672,7 +53336,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T03:14:05+00:00",
-      "last_seen": "2026-12-26T15:57:01+00:00",
+      "last_seen": "2026-12-27T16:32:08+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -52970,6 +53634,42 @@
       "http_status": 200,
       "first_seen": "2026-11-17T18:44:09+00:00",
       "last_seen": "2026-11-17T18:44:09+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "domain": "scienceofpeople.com",
+      "url": "https://www.scienceofpeople.com/quotes-about-life/",
+      "title": "The 300 Best Quotes About Life That Will Actually Inspire You",
+      "search_snippet": "Feb 9, 2024 · For millennia, poets, speakers, authors, artists, filmmakers, and musicians have tried to capture the essence of life. …",
+      "categories": [
+        "rewards"
+      ],
+      "signup_pages_checked": [
+        "https://www.scienceofpeople.com/contact/",
+        "https://www.scienceofpeople.com/quotes-about-life/",
+        "https://www.scienceofpeople.com/training/people-skills-intensive/"
+      ],
+      "phone_form_detected": false,
+      "phone_forms": [],
+      "privacy_url": "https://www.scienceofpeople.com/privacy-policy/",
+      "privacy_policy_checked": true,
+      "marketing_disclosure_patterns": [
+        "(marketing partners|advertising partners|third.party marketers|lead generators).{0,120}(share|receive|provide|disclose)",
+        "sell.{0,100}(personal information|personal data|information|data)"
+      ],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [
+        "ding, using and disclosing your information is for our legitimate business purposes and to provide you with a safe, smooth, efficient, and customized experience. we will not rent, sell, lease or barter your information to anyone unless you grant us explicit permission for this information to be shared. we will use this information in order to: provide users with our services, products and customer support including, but not limited to, fulfilling product purchase orders, delivering course instruction, pr",
+        "r for data verification, data centralization and/or logistics purposes; with affiliated entities that provide payment processing services on our behalf; with vendors, consultants, marketing partners, and other service providers who need access to such information to carry out work on our behalf; in response to a request for information by a competent authority if we believe disclosure is in accordance with, or is otherwise required by, any a"
+      ],
+      "qualified_phone_and_marketing_disclosure": false,
+      "search_queries": [
+        "quote comparison form phone number marketing partners"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:27:07+00:00",
+      "last_seen": "2026-12-27T16:27:07+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -53725,7 +54425,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:47:43+00:00",
-      "last_seen": "2026-12-26T15:52:53+00:00",
+      "last_seen": "2026-12-27T16:28:20+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -53935,7 +54635,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-24T20:22:10+00:00",
-      "last_seen": "2026-12-26T15:55:11+00:00",
+      "last_seen": "2026-12-27T16:30:46+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -54073,7 +54773,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T17:42:43+00:00",
-      "last_seen": "2026-12-26T15:50:34+00:00",
+      "last_seen": "2026-12-27T16:25:55+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -54177,7 +54877,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:47:40+00:00",
-      "last_seen": "2026-12-26T15:52:54+00:00",
+      "last_seen": "2026-12-27T16:28:17+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -54419,10 +55119,11 @@
       "domain": "sos.ca.gov",
       "url": "https://www.sos.ca.gov/business-programs/business-entities",
       "title": "Business Entities :: California Secretary of State",
-      "search_snippet": "The Business Entities Section of the Secretary of State’s office processes filings, maintains records and provides information to the … Read more",
+      "search_snippet": "Over 140 Business Filings, Name Reservations, and Orders for Certificates of Status and Certified Copies of Corporations, Limited …",
       "categories": [],
       "signup_pages_checked": [
         "https://www.sos.ca.gov/business-programs/business-entities",
+        "https://www.sos.ca.gov/business-programs/business-entities/contact",
         "https://www.sos.ca.gov/business-programs/business-entities/contact/",
         "https://www.sos.ca.gov/contact-information",
         "https://www.sos.ca.gov/contact-information/"
@@ -54444,7 +55145,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-30T22:52:49+00:00",
-      "last_seen": "2026-12-13T01:26:48+00:00",
+      "last_seen": "2026-12-27T16:31:40+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -54506,7 +55207,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:43:46+00:00",
-      "last_seen": "2026-12-26T15:48:00+00:00",
+      "last_seen": "2026-12-27T16:23:52+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -54849,7 +55550,7 @@
       "domain": "statefarm.com",
       "url": "https://www.statefarm.com/",
       "title": "State Farm® | An Insurance Company Valued For Over 100 Years",
-      "search_snippet": "Discover State Farm's personalized insurance options with our innovative Personal Price Plan®. With over 100 years of experience, …",
+      "search_snippet": "Explore the options State Farm offers with homeowners insurance from bundling 2 and home protection devices to roofing material …",
       "categories": [
         "lead_generation",
         "rewards"
@@ -54884,7 +55585,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:46:42+00:00",
-      "last_seen": "2026-12-26T15:51:33+00:00",
+      "last_seen": "2026-12-27T16:27:41+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -55486,7 +56187,7 @@
         "survey participant registration telephone number lead generation"
       ],
       "first_seen": "2026-11-11T20:10:06+00:00",
-      "last_seen": "2026-12-26T15:49:48+00:00",
+      "last_seen": "2026-12-27T16:25:31+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -55506,30 +56207,6 @@
       ],
       "phone_form_detected": true,
       "phone_forms": [
-        {
-          "page_url": "https://support.microsoft.com/en-us/accounts-billing/rewards/learn-about-microsoft-rewards#supArticleContent",
-          "action": "javascript:void(0);",
-          "method": "GET",
-          "phone_fields": [
-            {
-              "name": "feedbackText",
-              "type": "textarea",
-              "label": "Any additional feedback? (Optional)"
-            }
-          ]
-        },
-        {
-          "page_url": "https://support.microsoft.com/en-us/accounts-billing/rewards/learn-about-microsoft-rewards",
-          "action": "javascript:void(0);",
-          "method": "GET",
-          "phone_fields": [
-            {
-              "name": "feedbackText",
-              "type": "textarea",
-              "label": "Any additional feedback? (Optional)"
-            }
-          ]
-        },
         {
           "page_url": "https://support.microsoft.com/en-us/accounts-billing/rewards/learn-about-microsoft-rewards#supArticleContent",
           "action": "javascript:void(0);",
@@ -55745,6 +56422,30 @@
               "label": "Any additional feedback? (Optional)"
             }
           ]
+        },
+        {
+          "page_url": "https://support.microsoft.com/en-us/accounts-billing/rewards/learn-about-microsoft-rewards",
+          "action": "javascript:void(0);",
+          "method": "GET",
+          "phone_fields": [
+            {
+              "name": "feedbackText",
+              "type": "textarea",
+              "label": "Any additional feedback? (Optional)"
+            }
+          ]
+        },
+        {
+          "page_url": "https://support.microsoft.com/en-us/accounts-billing/rewards/learn-about-microsoft-rewards#ocArticle",
+          "action": "javascript:void(0);",
+          "method": "GET",
+          "phone_fields": [
+            {
+              "name": "feedbackText",
+              "type": "textarea",
+              "label": "Any additional feedback? (Optional)"
+            }
+          ]
         }
       ],
       "marketing_disclosure_patterns": [],
@@ -55898,7 +56599,7 @@
         "survey participant registration telephone number lead generation"
       ],
       "first_seen": "2026-11-11T20:10:16+00:00",
-      "last_seen": "2026-12-26T15:49:21+00:00",
+      "last_seen": "2026-12-27T16:24:59+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -55940,7 +56641,7 @@
         "survey participant registration telephone number lead generation"
       ],
       "first_seen": "2026-11-11T20:10:13+00:00",
-      "last_seen": "2026-12-26T15:49:20+00:00",
+      "last_seen": "2026-12-27T16:24:56+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -56026,6 +56727,34 @@
         " by visiting http://www.networkadvertising.org/choices . providing your pd for lookalike or similar audience marketing we may provide your pd to third parties for similar audience marketing purposes. similar audience marketing is also called lookalike audience marketing. the third parties we provide your pd to for this type of marketing include facebook and/or google. using your pd for similar audience marketing or"
       ],
       "qualified_phone_and_marketing_disclosure": false
+    },
+    {
+      "domain": "sutterhealth.org",
+      "url": "https://www.sutterhealth.org/billing-insurance/financial-assistance",
+      "title": "Help Paying Your Bill (Financial Assistance, Billing and Collections) at Sutter Health",
+      "search_snippet": "Sutter Health is committed to providing financial assistance to qualified low-income patients and patients who have insurance that …",
+      "categories": [],
+      "signup_pages_checked": [
+        "https://www.sutterhealth.org/billing-insurance/financial-assistance",
+        "https://www.sutterhealth.org/contact-us",
+        "https://www.sutterhealth.org/patient-resources/my-health-online"
+      ],
+      "phone_form_detected": false,
+      "phone_forms": [],
+      "privacy_url": "https://www.sutterhealth.org/patient-resources/privacy",
+      "privacy_policy_checked": true,
+      "marketing_disclosure_patterns": [],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [],
+      "qualified_phone_and_marketing_disclosure": false,
+      "search_queries": [
+        "financial services lead form phone number third party marketing"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:29:32+00:00",
+      "last_seen": "2026-12-27T16:29:32+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
     },
     {
       "domain": "svpg.com",
@@ -56385,7 +57114,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:46:10+00:00",
-      "last_seen": "2026-12-26T15:51:12+00:00",
+      "last_seen": "2026-12-27T16:26:41+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -56426,7 +57155,7 @@
       "domain": "tax.hawaii.gov",
       "url": "https://tax.hawaii.gov/get/",
       "title": "General Excise Tax (GET) Information | Department of Taxation",
-      "search_snippet": "Aug 27, 2026 · The General Excise Tax (GET) is Hawaii’s tax on business activity. It is imposed on the gross income or gross … Read more",
+      "search_snippet": "Aug 27, 2026 · The General Excise Tax (GET) is Hawaii’s tax on business activity. It is imposed on the gross income or gross …",
       "categories": [],
       "signup_pages_checked": [
         "https://tax.hawaii.gov/contact/",
@@ -56445,7 +57174,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T17:41:51+00:00",
-      "last_seen": "2026-12-25T16:44:44+00:00",
+      "last_seen": "2026-12-27T16:25:27+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -56605,6 +57334,32 @@
       "http_status": 200,
       "first_seen": "2026-12-16T04:25:57+00:00",
       "last_seen": "2026-12-16T04:25:57+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "domain": "telephonem.com",
+      "url": "https://telephonem.com/",
+      "title": "Telephone官网 - 欢迎访问telephone(中国大陆)官方网站",
+      "search_snippet": "Telephone官网版是一款主打隐私保护和安全通讯的全球化社交软件，支持多平台下载及跨设备同步功能。 在中国大陆官方网站 …",
+      "categories": [],
+      "signup_pages_checked": [
+        "https://telephonem.com/"
+      ],
+      "phone_form_detected": false,
+      "phone_forms": [],
+      "privacy_url": "https://telephonem.com/privacy.html",
+      "privacy_policy_checked": true,
+      "marketing_disclosure_patterns": [],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [],
+      "qualified_phone_and_marketing_disclosure": false,
+      "search_queries": [
+        "telephone solicitation third party marketing consent signup"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:31:54+00:00",
+      "last_seen": "2026-12-27T16:31:54+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -56975,7 +57730,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T17:48:18+00:00",
-      "last_seen": "2026-12-10T00:18:42+00:00",
+      "last_seen": "2026-12-27T16:28:59+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -57050,7 +57805,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:45:46+00:00",
-      "last_seen": "2026-12-26T15:50:30+00:00",
+      "last_seen": "2026-12-27T16:25:53+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -57393,7 +58148,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:44:22+00:00",
-      "last_seen": "2026-12-26T15:49:03+00:00",
+      "last_seen": "2026-12-27T16:24:40+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -57702,7 +58457,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:51:07+00:00",
-      "last_seen": "2026-12-26T15:54:44+00:00",
+      "last_seen": "2026-12-27T16:30:08+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -57831,6 +58586,40 @@
       "notes": ""
     },
     {
+      "domain": "today.com",
+      "url": "https://www.today.com/life/quotes/inspirational-quotes-rcna30589",
+      "title": "101 Inspirational Quotes to Uplift and Motivate You",
+      "search_snippet": "Dec 31, 2025 · Whether you’re the one who could use some reassurance, or you’re seeking to pass along good vibes to a friend or …",
+      "categories": [
+        "subscriptions"
+      ],
+      "signup_pages_checked": [
+        "https://www.today.com/about/today-rcna226078",
+        "https://www.today.com/information/today-show-live-plaza-nyc-rcna260637",
+        "https://www.today.com/life/quotes/inspirational-quotes-rcna30589"
+      ],
+      "phone_form_detected": false,
+      "phone_forms": [],
+      "privacy_url": "https://www.nbcuniversal.com/privacy/cookies#cookie_management",
+      "privacy_policy_checked": true,
+      "marketing_disclosure_patterns": [
+        "share.{0,120}(marketing partners|advertising partners|third.party marketers|lead generators|advertisers)"
+      ],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [
+        "this is not an exhaustive list. we are not responsible for the effectiveness of any other providers’ opt-out mechanisms. flash local storage: these cookies are also known as local shared objects and may be used to store your preferences or display content by us, advertisers and other third-parties. flash cookies need to be deleted in the storage section of your flash player settings manager. interest-based advertising: most third-party advertisers offer a way to opt out of their interest-b"
+      ],
+      "qualified_phone_and_marketing_disclosure": false,
+      "search_queries": [
+        "quote comparison form phone number marketing partners"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:27:06+00:00",
+      "last_seen": "2026-12-27T16:27:06+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
       "domain": "todaycash.com",
       "url": "https://www.todaycash.com/",
       "title": "Today Cash - The Clear Choice For Your Financial Needs",
@@ -57913,7 +58702,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-17T18:42:15+00:00",
-      "last_seen": "2026-12-18T15:54:04+00:00",
+      "last_seen": "2026-12-27T16:25:30+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -57983,7 +58772,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:44:28+00:00",
-      "last_seen": "2026-12-26T15:49:18+00:00",
+      "last_seen": "2026-12-27T16:24:53+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -58169,7 +58958,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:51:03+00:00",
-      "last_seen": "2026-12-26T15:54:42+00:00",
+      "last_seen": "2026-12-27T16:30:05+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -58215,7 +59004,7 @@
       "domain": "truecar.com",
       "url": "https://www.truecar.com/",
       "title": "TRUECar | Save Time & Money on New & Used Cars for Sale",
-      "search_snippet": "Shop new & used cars, sell your car, and find all the vehicle information you need with our research tools.",
+      "search_snippet": "TrueCar lets you control your car-buying journey. Shop new & used cars, sell your car, and find all the vehicle information you need …",
       "categories": [],
       "signup_pages_checked": [
         "https://www.truecar.com/",
@@ -58245,7 +59034,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-14T15:56:43+00:00",
-      "last_seen": "2026-12-24T16:39:12+00:00",
+      "last_seen": "2026-12-27T16:27:54+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -58375,7 +59164,7 @@
         "loyalty program sign up telephone number promotional partners"
       ],
       "first_seen": "2026-11-11T20:10:42+00:00",
-      "last_seen": "2026-12-26T15:48:06+00:00",
+      "last_seen": "2026-12-27T16:23:57+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -58452,7 +59241,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:51:32+00:00",
-      "last_seen": "2026-12-26T15:55:13+00:00",
+      "last_seen": "2026-12-27T16:30:39+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -59208,7 +59997,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:50:33+00:00",
-      "last_seen": "2026-12-26T15:54:29+00:00",
+      "last_seen": "2026-12-27T16:29:45+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -59266,7 +60055,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-25T19:31:07+00:00",
-      "last_seen": "2026-12-24T16:43:48+00:00",
+      "last_seen": "2026-12-27T16:29:18+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -59322,7 +60111,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T03:11:57+00:00",
-      "last_seen": "2026-12-26T15:53:50+00:00",
+      "last_seen": "2026-12-27T16:29:16+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -59908,8 +60697,8 @@
     },
     {
       "domain": "valpak.com",
-      "url": "https://www.valpak.com/local/buffalo-ny",
-      "title": "Buffalo, NY Printable Free Online  Coupons",
+      "url": "https://www.valpak.com/coupon-codes/browse",
+      "title": "Valpak: Printable Coupons, Online Promo Codes and Local Deals",
       "search_snippet": "Save money with local coupons for home repair, restaurants, automotive, entertainment and grocery shopping.",
       "categories": [
         "offers_and_samples",
@@ -59935,7 +60724,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-12-18T15:54:35+00:00",
-      "last_seen": "2026-12-25T16:45:23+00:00",
+      "last_seen": "2026-12-27T16:25:57+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -60516,9 +61305,9 @@
     },
     {
       "domain": "vocabulary.com",
-      "url": "https://www.vocabulary.com/dictionary/get",
-      "title": "Get -\r\n\t\t\t\tDefinition, Meaning & Synonyms | Vocabulary.com",
-      "search_snippet": "Get is one of those little words with a hundred applications. A common meaning is fetch, as in, go get a dictionary off the shelf.",
+      "url": "https://www.vocabulary.com/dictionary/request",
+      "title": "Request -\r\n\t\t\t\tDefinition, Meaning & Synonyms | Vocabulary.com",
+      "search_snippet": "To request something means to formally ask for it. If you're sick of always getting a middle seat on the airplane, put in a request for …",
       "categories": [
         "ad_supported_media",
         "rewards",
@@ -60547,7 +61336,7 @@
         "request information form phone number sold shared advertisers"
       ],
       "first_seen": "2026-11-11T20:10:23+00:00",
-      "last_seen": "2026-12-26T15:49:44+00:00",
+      "last_seen": "2026-12-27T16:31:46+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -60706,6 +61495,7 @@
         "https://www.walmart.com/blocked?url=L2NwL2NocmlzdG1hcy1zaG9wLzEzODYwODg/YXRoQXNzZXQ9ZXlKaGRHaGpjR2xrSWpvaU5qSTFNVEpqWkRVdFpUSTNaUzAwWmpRd0xUa3lPV0l0WXpGaVl6Y3dZelpqWldJNElpd2lZV1ZqZFNJNmV5SnpJam94TGpBc0luTjBJam9pTUNKOUxDSmhaWGR5SWpvaVIwMWZRVlJEVWlKOSZhdGhlbmE9dHJ1ZQ==&uuid=c3e3c374-f693-11f1-8eb7-6d39dfd5efb5&vid=&g=b",
         "https://www.walmart.com/blocked?url=L2NwL2NocmlzdG1hcy1zaG9wLzEzODYwODg/YXRoQXNzZXQ9ZXlKaGRHaGpjR2xrSWpvaU5qSTFNVEpqWkRVdFpUSTNaUzAwWmpRd0xUa3lPV0l0WXpGaVl6Y3dZelpqWldJNElpd2lZV1ZqZFNJNmV5SnpJam94TGpBc0luTjBJam9pTUNKOUxDSmhaWGR5SWpvaVIwMWZRVlJEVWlKOSZhdGhlbmE9dHJ1ZQ==&uuid=e0ae4972-f292-11f1-9a68-9fadd68b2e16&vid=&g=b",
         "https://www.walmart.com/blocked?url=L2NwL2RpZXRhcnktbGlmZXN0eWxlLXNob3AvNTAwNDQ4MT9hdGhBc3NldD1leUpoZEdoamNHbGtJam9pTnpSalpqZGtabUV0Tm1ZNU1pMDBOalZqTFRsaFpqY3ROMkUzTldSa1pHWTFOV1kySWl3aVlXVmpkU0k2ZXlKeklqb3hMakFzSW5OMElqb2lNQ0o5TENKaFpYZHlJam9pUTFSU0luMD0mYXRoZW5hPXRydWU=&uuid=2d61d7bf-0144-11f2-b08b-569bca88438d&vid=&g=b",
+        "https://www.walmart.com/blocked?url=L2NwL2Rpbm5lci10b25pZ2h0LzU2ODEwMjk/YXRoQXNzZXQ9ZXlKaGRHaGpjR2xrSWpvaU5tSTFOemN5TkRBdE9UZzFPUzAwWXpaaExUbGpObU10WlRrMVlXWmtNVFUxWVRSaklpd2lZV1ZqZFNJNmV5SnpJam94TGpBc0luTjBJam9pTUNKOUxDSmhaWGR5SWpvaVIwMWZRMVJTSW4wPSZhdGhlbmE9dHJ1ZQ==&uuid=4e3d784f-0212-11f2-b38d-91d3fbca6183&vid=&g=b",
         "https://www.walmart.com/blocked?url=L2NwL3ByZXNjcmlwdGlvbi1nbGFzc2VzLzE5MDc2NTc=&uuid=2b84cb5c-eb53-11f1-89ae-83752f49e9f9&vid=&g=b",
         "https://www.walmart.com/blocked?url=L2NwL3ByZXNjcmlwdGlvbi1nbGFzc2VzLzE5MDc2NTc=&uuid=e02f9bca-ea95-11f1-9bcb-3ca2947f08b6&vid=&g=b",
         "https://www.walmart.com/blocked?url=L2NwL3RveXMvNDE3MT9hdGhBc3NldD1leUpoZEdoamNHbGtJam9pTmpBMU5qY3hNVEl0TldJek9TMDBZVGhoTFRrNFl6a3RNR0V3Tm1ZNU9HSTJaV014SWl3aVlXVmpkU0k2ZXlKeklqb3hMakFzSW5OMElqb2lNQ0o5TENKaFpYZHlJam9pUTFSU0luMD0mYXRoZW5hPXRydWU=&uuid=deba9878-e50b-11f1-bcba-b93e29e782dc&vid=&g=b",
@@ -60750,6 +61540,7 @@
         "https://www.walmart.com/blocked?url=L3Nob3AvaG9saWRheS1mYXNoaW9uL2hvbGlkYXktcGFydHktb3V0Zml0cz9hdGhBc3NldD1leUpoZEdoamNHbGtJam9pTkdFeU5HTTRPR0V0TWpObU9DMDBZak13TFdGak16WXROVGs0TURjMk9UTTRORGsySWl3aVlXVmpkU0k2ZXlKeklqb3hMakFzSW5OMElqb2lNQ0o5TENKaFpYZHlJam9pUTFSU0luMD0mYXRoZW5hPXRydWU=&uuid=bebd7b28-e2b6-11f1-8014-bac4d60ae253&vid=&g=b",
         "https://www.walmart.com/blocked?url=L3Nob3AvaG9saWRheS1mYXNoaW9uL2hvbGlkYXktcGFydHktb3V0Zml0cz9hdGhBc3NldD1leUpoZEdoamNHbGtJam9pTkdFeU5HTTRPR0V0TWpObU9DMDBZak13TFdGak16WXROVGs0TURjMk9UTTRORGsySWl3aVlXVmpkU0k2ZXlKeklqb3hMakFzSW5OMElqb2lNQ0o5TENKaFpYZHlJam9pUjAxZlFWUkRVaUo5JmF0aGVuYT10cnVl&uuid=c4222446-f693-11f1-97e9-066b4988f10a&vid=&g=b",
         "https://www.walmart.com/blocked?url=L3Nob3AvaG9saWRheS1mYXNoaW9uL2hvbGlkYXktcGFydHktb3V0Zml0cz9hdGhBc3NldD1leUpoZEdoamNHbGtJam9pTkdFeU5HTTRPR0V0TWpObU9DMDBZak13TFdGak16WXROVGs0TURjMk9UTTRORGsySWl3aVlXVmpkU0k2ZXlKeklqb3hMakFzSW5OMElqb2lNQ0o5TENKaFpYZHlJam9pUjAxZlFWUkRVaUo5JmF0aGVuYT10cnVl&uuid=fc8e488a-f42e-11f1-bcc2-86e6882bd69c&vid=&g=b",
+        "https://www.walmart.com/blocked?url=L3Nob3AvaG9saWRheS1ob21lL2hvbGlkYXktc3RvcmFnZT9hdGhBc3NldD1leUpoZEdoamNHbGtJam9pTm1VNE4yUmtaamd0TWpoaVlTMDBOMlZpTFdFeE9EWXRNR1l4T1RSbU0ySXhaRFJqSWl3aVlXVmpkU0k2ZXlKeklqb3hMakFzSW5OMElqb2lNQ0o5TENKaFpYZHlJam9pUmtOZlFWUkRVaUo5JmF0aGVuYT10cnVl&uuid=4df0efc2-0212-11f2-9823-5fd8572f2aa8&vid=&g=b",
         "https://www.walmart.com/blocked?url=L3Nob3AvaG9saWRheS1ob21lL2hvbGlkYXktc3RvcmFnZT9hdGhBc3NldD1leUpoZEdoamNHbGtJam9pTm1VNE4yUmtaamd0TWpoaVlTMDBOMlZpTFdFeE9EWXRNR1l4T1RSbU0ySXhaRFJqSWl3aVlXVmpkU0k2ZXlKeklqb3hMakFzSW5OMElqb2lNQ0o5TENKaFpYZHlJam9pUmtOZlFWUkRVaUo5JmF0aGVuYT10cnVl&uuid=aae85e5f-0082-11f2-8e09-bc3551a10144&vid=&g=b",
         "https://www.walmart.com/blocked?url=L3Nob3AvaG9saWRheS1ob21lL2tpdGNoZW4/ZmFjZXQ9ZmFjZXRfcHJvZHVjdF90eXBlJTNBQmFraW5nK0Rpc2hlcyslMjYrQ2Fzc2Vyb2xlcyU3QyU3Q2ZhY2V0X3Byb2R1Y3RfdHlwZSUzQUJyZWFkK01ha2VycyU3QyU3Q2ZhY2V0X3Byb2R1Y3RfdHlwZSUzQVBpZSslMjYrVGFydCtQYW5zJTdDJTdDZmFjZXRfcHJvZHVjdF90eXBlJTNBTXVmZmluK1BhbnMrJTI2K0luZGl2aWR1YWwrQmFraW5nK01vbGRzJTdDJTdDZmFjZXRfcHJvZHVjdF90eXBlJTNBRHV0Y2grT3ZlbnMlN0MlN0NmYWNldF9wcm9kdWN0X3R5cGUlM0FCcmVhZCslMjYrTG9hZitQYW5zJTdDJTdDZmFjZXRfcHJvZHVjdF90eXBlJTNBQ2hhZmluZytEaXNoZXMlN0MlN0NmYWNldF9wcm9kdWN0X3R5cGUlM0FCYWtld2FyZStTZXRzJTdDJTdDZmFjZXRfcHJvZHVjdF90eXBlJTNBQmFraW5nKyUyNitDb29raWUrU2hlZXRzJTdDJTdDZmFjZXRfcHJvZHVjdF90eXBlJTNBQ29va3dhcmUrU2V0cyU3QyU3Q2ZhY2V0X3Byb2R1Y3RfdHlwZSUzQU1peGluZytCb3dscyU3QyU3Q2ZhY2V0X3Byb2R1Y3RfdHlwZSUzQUN1dHRpbmcrQm9hcmRzKyUyNitCdXRjaGVyK0Jsb2NrcyU3QyU3Q2ZhY2V0X3Byb2R1Y3RfdHlwZSUzQUNha2UrU3RhbmRzJTdDJTdDZmFjZXRfcHJvZHVjdF90eXBlJTNBQ29va2llK0N1dHRlcnMrJTI2K1N0YW1wcyU3QyU3Q2ZhY2V0X3Byb2R1Y3RfdHlwZSUzQUdpZnQrQmFncyU3QyU3Q2ZhY2V0X3Byb2R1Y3RfdHlwZSUzQUdpZnQrQm94ZXMlN0MlN0NmYWNldF9wcm9kdWN0X3R5cGUlM0FGcm9zdGluZyslMjYrSWNpbmclN0MlN0NmYWNldF9wcm9kdWN0X3R5cGUlM0FEZXNzZXJ0K1Nwcmlua2xlcyslMjYrRGVjb3JhdGlvbnMlN0MlN0NmYWNldF9wcm9kdWN0X3R5cGUlM0FDYW5keStNZWx0cyU3QyU3Q2ZhY2V0X3Byb2R1Y3RfdHlwZSUzQUJha2luZytNYXRzJTdDJTdDZmFjZXRfcHJvZHVjdF90eXBlJTNBRm9vZCtTdG9yYWdlK0phcnMrJTI2K0NvbnRhaW5lcnMlN0MlN0NmYWNldF9wcm9kdWN0X3R5cGUlM0FDdXBzKyUyNitNdWdzJTdDJTdDZmFjZXRfcHJvZHVjdF90eXBlJTNBQmFraW5nK0N1cHMlN0MlN0NmYWNldF9wcm9kdWN0X3R5cGUlM0FTZXJ2aW5nK1RyYXlzJTdDJTdDZmFjZXRfcHJvZHVjdF90eXBlJTNBQ2FuZHkrJTI2K0Zvb2QtR3JhZGUrTW9sZHMlN0MlN0NmYWNldF9wcm9kdWN0X3R5cGUlM0FTdGFuZCtNaXhlcnMlN0MlN0NmYWNldF9wcm9kdWN0X3R5cGUlM0FCbGVuZGVycyU3QyU3Q2ZhY2V0X3Byb2R1Y3RfdHlwZSUzQUtpdGNoZW4rJTI2K0Nvb2tpbmcrVXRlbnNpbCtTZXRzJmF0aEFzc2V0PWV5SmhkR2hqY0dsa0lqb2lOMlpoTkdabE0ySXRaR1U0TUMwME5XUmxMVGc0T1RJdE1XUmtZakprWkRZd05qbGtJaXdpWVdWamRTSTZleUp6SWpveExqQXNJbk4wSWpvaU1DSjlMQ0poWlhkeUlqb2lSa05mUVZSRFVpSjkmYXRoZW5hPXRydWU=&uuid=7b40b5a2-f50d-11f1-a94e-ad10b99d1b70&vid=&g=b",
         "https://www.walmart.com/blocked?url=L3Nob3Avc2F2aW5ncy90b3lzP3NvcnQ9YmVzdF9zZWxsZXImYXRoQXNzZXQ9ZXlKaGRHaGpjR2xrSWpvaU5XUm1NR0ZsWm1RdE1UZzVPUzAwWXpKakxXRTJNbVl0WTJVNFpqaGtZekJpTm1Reklpd2lZV1ZqZFNJNmV5SnpJam94TGpBc0luTjBJam9pTUNKOUxDSmhaWGR5SWpvaVExUlNJbjA9JmF0aGVuYT10cnVl&uuid=4460d73b-f909-11f1-be51-f6eaa96698e7&vid=&g=b",
@@ -60796,7 +61587,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:46:11+00:00",
-      "last_seen": "2026-12-26T15:51:14+00:00",
+      "last_seen": "2026-12-27T16:26:45+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -61256,7 +62047,7 @@
       "domain": "webmd.com",
       "url": "https://www.webmd.com/",
       "title": "WebMD - Better information. Better health.",
-      "search_snippet": "Learn how healthy foods and everyday habits can help manage cholesterol. Get the latest on player injuries, including severity, …",
+      "search_snippet": "Providing credible health information, supportive community, and educational services by blending award-winning expertise in …",
       "categories": [
         "ad_supported_media",
         "offers_and_samples",
@@ -61282,7 +62073,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:50:30+00:00",
-      "last_seen": "2026-12-26T15:54:20+00:00",
+      "last_seen": "2026-12-27T16:29:38+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -61947,7 +62738,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:46:36+00:00",
-      "last_seen": "2026-12-26T15:51:27+00:00",
+      "last_seen": "2026-12-27T16:27:00+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -61986,7 +62777,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:45:55+00:00",
-      "last_seen": "2026-12-26T15:50:51+00:00",
+      "last_seen": "2026-12-27T16:26:20+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -62071,6 +62862,37 @@
       "notes": ""
     },
     {
+      "domain": "woobox.com",
+      "url": "https://woobox.com/fgm2tz",
+      "title": "Create Sweepstakes — Ended Example: Interactive Summer Prize Drawing Campaign — Woobox",
+      "search_snippet": "Eligibility: The Click to Win Giveaway (the “Promotion”) is open only to legal residents of the 50 United States and the District of …",
+      "categories": [
+        "subscriptions",
+        "sweepstakes"
+      ],
+      "signup_pages_checked": [
+        "https://woobox.com/fgm2tz",
+        "https://woobox.com/sweepstakes",
+        "https://woobox.com/ugc-contest"
+      ],
+      "phone_form_detected": false,
+      "phone_forms": [],
+      "privacy_url": "https://woobox.com/privacy",
+      "privacy_policy_checked": true,
+      "marketing_disclosure_patterns": [],
+      "explicit_telemarketing_terms": [],
+      "privacy_evidence_excerpts": [],
+      "qualified_phone_and_marketing_disclosure": false,
+      "search_queries": [
+        "giveaway entry phone number third party marketing consent"
+      ],
+      "http_status": 200,
+      "first_seen": "2026-12-27T16:23:33+00:00",
+      "last_seen": "2026-12-27T16:23:33+00:00",
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
       "domain": "woodlandmoving.com",
       "url": "https://www.woodlandmoving.com/",
       "title": "Woodland Moving & Logistics Inc. | Local & Long-Distance Moving",
@@ -62115,9 +62937,9 @@
     },
     {
       "domain": "word.cloud.microsoft",
-      "url": "https://word.cloud.microsoft/create/en/newsletter-maker/",
-      "title": "Newsletters: Free online newsletter maker and templates | Microsoft Word",
-      "search_snippet": "Make polished newsletters using editable Word templates that are easy to print and share personal or company news. Find the right …",
+      "url": "https://word.cloud.microsoft/create/en/newsletter-templates/",
+      "title": "Free Microsoft Word newsletter templates to customize and print | Microsoft Word",
+      "search_snippet": "Easily create newsletters for business or education with these customizable newsletter templates. Personalize layouts, add branding, …",
       "categories": [
         "ad_supported_media",
         "subscriptions"
@@ -62139,7 +62961,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:46:03+00:00",
-      "last_seen": "2026-12-26T15:50:53+00:00",
+      "last_seen": "2026-12-27T16:26:21+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -62259,7 +63081,7 @@
       "domain": "worldbank.org",
       "url": "https://www.worldbank.org/ext/en/topic/education",
       "title": "Education & Skills | World Bank Group",
-      "search_snippet": "Education and skills increase human capital and job prospects. Smart financing and policy for schools, teachers, foundational …",
+      "search_snippet": "Education is the foundation to skills development and jobs, and the surest way out of poverty, empowering generations to earn an …",
       "categories": [],
       "signup_pages_checked": [
         "https://www.worldbank.org/ext/en/topic/education"
@@ -62277,7 +63099,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-19T18:29:45+00:00",
-      "last_seen": "2026-12-03T11:52:12+00:00",
+      "last_seen": "2026-12-27T16:28:59+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -62346,7 +63168,7 @@
         "sweepstakes entry form phone number sponsors marketing partners privacy policy"
       ],
       "first_seen": "2026-11-11T20:09:35+00:00",
-      "last_seen": "2026-12-23T16:45:30+00:00",
+      "last_seen": "2026-12-27T16:23:23+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -62427,7 +63249,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-12T03:08:16+00:00",
-      "last_seen": "2026-12-24T16:40:13+00:00",
+      "last_seen": "2026-12-27T16:24:55+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
@@ -63132,7 +63954,7 @@
         "paid survey registration mobile phone number third parties"
       ],
       "first_seen": "2026-11-11T20:10:19+00:00",
-      "last_seen": "2026-12-26T15:47:39+00:00",
+      "last_seen": "2026-12-27T16:23:37+00:00",
       "review_status": "unreviewed",
       "notes": "",
       "signup_pages_checked": [
@@ -63161,12 +63983,13 @@
     },
     {
       "domain": "zh.wikipedia.org",
-      "url": "https://zh.wikipedia.org/wiki/%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80",
-      "title": "市场营销 - 维基百科，自由的百科全书",
-      "search_snippet": "市场营销 （英語： Marketing，台湾稱為 行销），又称为 市场学 、 市场营销學 、或 行銷學。 它是指 个人 或 群体 通过 创造 并同他 … Read more",
+      "url": "https://zh.wikipedia.org/wiki/%E7%94%B5%E8%AF%9D",
+      "title": "电话 - 维基百科，自由的百科全书",
+      "search_snippet": "电话 是一種可以傳送與接收 聲音 的 遠程通信 裝置。 早在十八世紀欧洲已有「電話」一詞，用來指用線串成的話筒（以線串起杯子） …",
       "categories": [],
       "signup_pages_checked": [
-        "https://zh.wikipedia.org/wiki/%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80"
+        "https://zh.wikipedia.org/wiki/%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80",
+        "https://zh.wikipedia.org/wiki/%E7%94%B5%E8%AF%9D"
       ],
       "phone_form_detected": false,
       "phone_forms": [],
@@ -63185,19 +64008,20 @@
       ],
       "qualified_phone_and_marketing_disclosure": false,
       "search_queries": [
-        "marketing partners may contact you by telephone privacy policy"
+        "marketing partners may contact you by telephone privacy policy",
+        "telephone solicitation third party marketing consent signup"
       ],
       "http_status": 200,
       "first_seen": "2026-11-20T18:02:11+00:00",
-      "last_seen": "2026-11-20T18:02:11+00:00",
+      "last_seen": "2026-12-27T16:31:59+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
     {
       "domain": "zillow.com",
-      "url": "https://www.zillow.com/",
-      "title": "Zillow: Real Estate, Apartments, Mortgages & Home Values",
-      "search_snippet": "Search millions of for-sale and rental listings, compare Zestimate® home values and connect with local professionals.",
+      "url": "https://www.zillow.com/meridian-id/",
+      "title": "Meridian ID Real Estate - Meridian ID Homes For Sale | Zillow",
+      "search_snippet": "Zillow has 880 homes for sale in Meridian ID. View listing photos, review sales history, and use our detailed real estate filters to find …",
       "categories": [
         "ad_supported_media",
         "surveys"
@@ -63220,6 +64044,7 @@
         "https://identity.zillow.com/u/login/identifier?state=hKFo2SBGdUtzQllrc0FQS25nRk5qS1dNZzBYSGxmeUEzc0lPTqFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIE9aeWlZb2l6QXhHdlZPMVJJckRnMlRxb0k3Y0Z5UTk3o2NpZNkgR2VWZWRKMGUzWHU2SUxZeTRDT3V0NXh1aUtBSkxNOWc",
         "https://identity.zillow.com/u/login/identifier?state=hKFo2SBHaHFLdlp5b3NpaGNudmVOZTdEQ0wzSnJnUnJRSTZTR6Fur3VuaXZlcnNhbC1sb2dpbqN0aWTZIHJnUnE5UkRRNG1pc2tHQlUySHdhX2RaT2dmVDkwWGNJo2NpZNkgR2VWZWRKMGUzWHU2SUxZeTRDT3V0NXh1aUtBSkxNOWc",
         "https://identity.zillow.com/u/login/identifier?state=hKFo2SBIZlpxYXMtYmk3TFNSUjd1RkFQdGdRZVdKNnJQRWxRa6Fur3VuaXZlcnNhbC1sb2dpbqN0aWTZIFp6ZGhiYm9rbTFNRlR2SlFsMXFETTFmTDA0QWEtYXJOo2NpZNkgR2VWZWRKMGUzWHU2SUxZeTRDT3V0NXh1aUtBSkxNOWc",
+        "https://identity.zillow.com/u/login/identifier?state=hKFo2SBIcWY1aHlZaWlCVlZISXBJeVZwUVBlX2YxMTZfSUhhSqFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIGpINnEzejFoZ1lseGYxUEhqSk03M05BdU1xcnN3S28wo2NpZNkgR2VWZWRKMGUzWHU2SUxZeTRDT3V0NXh1aUtBSkxNOWc",
         "https://identity.zillow.com/u/login/identifier?state=hKFo2SBMSzRqdmI5RnVWYksyaDJQOF9sM2w2WHo5THhyQTlHUaFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIFJnTzIzb19zLTZvUHRHeG5UNG8xSEJmbmkwQXpXYTZTo2NpZNkgR2VWZWRKMGUzWHU2SUxZeTRDT3V0NXh1aUtBSkxNOWc",
         "https://identity.zillow.com/u/login/identifier?state=hKFo2SBNc2dacWxUMDNqdjlSTVFUb0t2dTQxbkk3cVFSdFpxV6Fur3VuaXZlcnNhbC1sb2dpbqN0aWTZIExHNzNIY2xSS25VWlZXNWhaZmdZeml2c0JMYTNPaG1Yo2NpZNkgR2VWZWRKMGUzWHU2SUxZeTRDT3V0NXh1aUtBSkxNOWc",
         "https://identity.zillow.com/u/login/identifier?state=hKFo2SBOTWVyT1YzX0ctNlBtVmxpSDZ4SkZpY3FaUGZRdExhcKFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIFZ6Q1RJM0tJUmhZWDYtRHg5Vlg4STJRaEVybUNsRWdao2NpZNkgR2VWZWRKMGUzWHU2SUxZeTRDT3V0NXh1aUtBSkxNOWc",
@@ -63251,6 +64076,7 @@
         "https://www.zillow.com/c/info/contact-us/",
         "https://www.zillow.com/homes/for_sale/",
         "https://www.zillow.com/learn/tag/foreclosures/",
+        "https://www.zillow.com/meridian-id/",
         "https://www.zillow.com/mortgage-calculator/",
         "https://www.zillow.com/north-providence-ri/houses/",
         "https://www.zillow.com/pueblo-co/",
@@ -63280,7 +64106,7 @@
       ],
       "http_status": 200,
       "first_seen": "2026-11-11T22:47:21+00:00",
-      "last_seen": "2026-12-26T15:52:30+00:00",
+      "last_seen": "2026-12-27T16:27:58+00:00",
       "review_status": "unreviewed",
       "notes": ""
     },
